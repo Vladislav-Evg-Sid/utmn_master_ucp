@@ -1,0 +1,4470 @@
+<!DOCTYPE html>
+<!-- saved from url=(0014)about:internet -->
+<html lang="en" data-critters-container="">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+  <title>Модеус - Планирование периода</title>
+  <!--<base href="/period-planning/">-->
+  <base href=".">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="https://utmn-test.modeus.org/period-planning/favicon.ico">
+  <style>
+    :root {
+      --surface-a: #ffffff;
+      --surface-b: #f8f9fa;
+      --surface-c: #e9ecef;
+      --surface-d: #dee2e6;
+      --surface-e: #ffffff;
+      --surface-f: #ffffff;
+      --text-color: #495057;
+      --text-color-secondary: #6c757d;
+      --primary-color: #2196F3;
+      --primary-color-text: #ffffff;
+      --font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol;
+      --surface-0: #ffffff;
+      --surface-50: #FAFAFA;
+      --surface-100: #F5F5F5;
+      --surface-200: #EEEEEE;
+      --surface-300: #E0E0E0;
+      --surface-400: #BDBDBD;
+      --surface-500: #9E9E9E;
+      --surface-600: #757575;
+      --surface-700: #616161;
+      --surface-800: #424242;
+      --surface-900: #212121;
+      --gray-50: #FAFAFA;
+      --gray-100: #F5F5F5;
+      --gray-200: #EEEEEE;
+      --gray-300: #E0E0E0;
+      --gray-400: #BDBDBD;
+      --gray-500: #9E9E9E;
+      --gray-600: #757575;
+      --gray-700: #616161;
+      --gray-800: #424242;
+      --gray-900: #212121;
+      --content-padding: 1rem;
+      --inline-spacing: .5rem;
+      --border-radius: 3px;
+      --surface-ground: #f8f9fa;
+      --surface-section: #ffffff;
+      --surface-card: #ffffff;
+      --surface-overlay: #ffffff;
+      --surface-border: #dee2e6;
+      --surface-hover: #e9ecef;
+      --maskbg: rgba(0, 0, 0, .4);
+      --highlight-bg: #E3F2FD;
+      --highlight-text-color: #495057;
+      --focus-ring: 0 0 0 .2rem #a6d5fa;
+      color-scheme: light
+    }
+
+    :root {
+      --blue-50: #f4fafe;
+      --blue-100: #cae6fc;
+      --blue-200: #a0d2fa;
+      --blue-300: #75bef8;
+      --blue-400: #4baaf5;
+      --blue-500: #2196f3;
+      --blue-600: #1c80cf;
+      --blue-700: #1769aa;
+      --blue-800: #125386;
+      --blue-900: #0d3c61;
+      --green-50: #f6fbf6;
+      --green-100: #d4ecd5;
+      --green-200: #b2ddb4;
+      --green-300: #90cd93;
+      --green-400: #6ebe71;
+      --green-500: #4caf50;
+      --green-600: #419544;
+      --green-700: #357b38;
+      --green-800: #2a602c;
+      --green-900: #1e4620;
+      --yellow-50: #fffcf5;
+      --yellow-100: #fef0cd;
+      --yellow-200: #fde4a5;
+      --yellow-300: #fdd87d;
+      --yellow-400: #fccc55;
+      --yellow-500: #fbc02d;
+      --yellow-600: #d5a326;
+      --yellow-700: #b08620;
+      --yellow-800: #8a6a19;
+      --yellow-900: #644d12;
+      --cyan-50: #f2fcfd;
+      --cyan-100: #c2eff5;
+      --cyan-200: #91e2ed;
+      --cyan-300: #61d5e4;
+      --cyan-400: #30c9dc;
+      --cyan-500: #00bcd4;
+      --cyan-600: #00a0b4;
+      --cyan-700: #008494;
+      --cyan-800: #006775;
+      --cyan-900: #004b55;
+      --pink-50: #fef4f7;
+      --pink-100: #fac9da;
+      --pink-200: #f69ebc;
+      --pink-300: #f1749e;
+      --pink-400: #ed4981;
+      --pink-500: #e91e63;
+      --pink-600: #c61a54;
+      --pink-700: #a31545;
+      --pink-800: #801136;
+      --pink-900: #5d0c28;
+      --indigo-50: #f5f6fb;
+      --indigo-100: #d1d5ed;
+      --indigo-200: #acb4df;
+      --indigo-300: #8893d1;
+      --indigo-400: #6372c3;
+      --indigo-500: #3f51b5;
+      --indigo-600: #36459a;
+      --indigo-700: #2c397f;
+      --indigo-800: #232d64;
+      --indigo-900: #192048;
+      --teal-50: #f2faf9;
+      --teal-100: #c2e6e2;
+      --teal-200: #91d2cc;
+      --teal-300: #61beb5;
+      --teal-400: #30aa9f;
+      --teal-500: #009688;
+      --teal-600: #008074;
+      --teal-700: #00695f;
+      --teal-800: #00534b;
+      --teal-900: #003c36;
+      --orange-50: #fff8f2;
+      --orange-100: #fde0c2;
+      --orange-200: #fbc791;
+      --orange-300: #f9ae61;
+      --orange-400: #f79530;
+      --orange-500: #f57c00;
+      --orange-600: #d06900;
+      --orange-700: #ac5700;
+      --orange-800: #874400;
+      --orange-900: #623200;
+      --bluegray-50: #f7f9f9;
+      --bluegray-100: #d9e0e3;
+      --bluegray-200: #bbc7cd;
+      --bluegray-300: #9caeb7;
+      --bluegray-400: #7e96a1;
+      --bluegray-500: #607d8b;
+      --bluegray-600: #526a76;
+      --bluegray-700: #435861;
+      --bluegray-800: #35454c;
+      --bluegray-900: #263238;
+      --purple-50: #faf4fb;
+      --purple-100: #e7cbec;
+      --purple-200: #d4a2dd;
+      --purple-300: #c279ce;
+      --purple-400: #af50bf;
+      --purple-500: #9c27b0;
+      --purple-600: #852196;
+      --purple-700: #6d1b7b;
+      --purple-800: #561561;
+      --purple-900: #3e1046;
+      --red-50: #fff5f5;
+      --red-100: #ffd1ce;
+      --red-200: #ffada7;
+      --red-300: #ff8980;
+      --red-400: #ff6459;
+      --red-500: #ff4032;
+      --red-600: #d9362b;
+      --red-700: #b32d23;
+      --red-800: #8c231c;
+      --red-900: #661a14;
+      --primary-50: #f4fafe;
+      --primary-100: #cae6fc;
+      --primary-200: #a0d2fa;
+      --primary-300: #75bef8;
+      --primary-400: #4baaf5;
+      --primary-500: #2196f3;
+      --primary-600: #1c80cf;
+      --primary-700: #1769aa;
+      --primary-800: #125386;
+      --primary-900: #0d3c61
+    }
+
+    html {
+      overflow-y: hidden !important
+    }
+
+    html,
+    body.full-screen {
+      height: 100%;
+      max-height: 100%
+    }
+
+    body {
+      font-family: Roboto, sans-serif !important
+    }
+
+    @font-face {
+      font-family: Roboto;
+      src: url(Roboto-Regular.83f6acca8a27a93c.ttf)
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html {
+      overflow-y: scroll
+    }
+
+    body {
+      margin: 0;
+      font-family: Roboto, sans-serif
+    }
+  </style>
+  <link rel="stylesheet" href="./Модеус - Планирование периода_team_files/styles.72fe0c92cb48716e.css" media="all"
+    onload="this.media=&#39;all&#39;"><noscript>
+    <link rel="stylesheet" href="styles.72fe0c92cb48716e.css">
+  </noscript>
+  <style>
+    .p-toast {
+      position: fixed;
+      width: 25rem
+    }
+
+    .p-toast-message {
+      overflow: hidden
+    }
+
+    .p-toast-message-content {
+      display: flex;
+      align-items: flex-start
+    }
+
+    .p-toast-message-text {
+      flex: 1 1 auto
+    }
+
+    .p-toast-top-right {
+      top: 20px;
+      right: 20px
+    }
+
+    .p-toast-top-left {
+      top: 20px;
+      left: 20px
+    }
+
+    .p-toast-bottom-left {
+      bottom: 20px;
+      left: 20px
+    }
+
+    .p-toast-bottom-right {
+      bottom: 20px;
+      right: 20px
+    }
+
+    .p-toast-top-center {
+      top: 20px;
+      left: 50%;
+      transform: translate(-50%)
+    }
+
+    .p-toast-bottom-center {
+      bottom: 20px;
+      left: 50%;
+      transform: translate(-50%)
+    }
+
+    .p-toast-center {
+      left: 50%;
+      top: 50%;
+      min-width: 20vw;
+      transform: translate(-50%, -50%)
+    }
+
+    .p-toast-icon-close {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      position: relative
+    }
+
+    .p-toast-icon-close.p-link {
+      cursor: pointer
+    }
+  </style>
+  <style>
+    ngx-guided-tour .guided-tour-user-input-mask {
+      position: fixed;
+      top: 0;
+      left: 0;
+      display: block;
+      height: 100%;
+      width: 100%;
+      max-height: 100vh;
+      text-align: center;
+      opacity: 0
+    }
+
+    ngx-guided-tour .guided-tour-spotlight-overlay {
+      position: fixed;
+      box-shadow: 0 0 0 9999px #000000b3, 0 0 1.5rem #00000080
+    }
+
+    ngx-guided-tour .tour-orb {
+      position: fixed;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%
+    }
+
+    ngx-guided-tour .tour-orb .tour-orb-ring {
+      width: 35px;
+      height: 35px;
+      position: relative;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      animation: pulse 2s linear infinite
+    }
+
+    ngx-guided-tour .tour-orb .tour-orb-ring:after {
+      content: "";
+      display: inline-block;
+      height: 100%;
+      width: 100%;
+      border-radius: 50%
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: translate(-50%, -50%) scale(.45);
+        opacity: 1
+      }
+
+      to {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 0
+      }
+    }
+
+    ngx-guided-tour .tour-step {
+      position: fixed
+    }
+
+    ngx-guided-tour .tour-step.page-tour-step {
+      max-width: 400px;
+      width: 50%;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%)
+    }
+
+    ngx-guided-tour .tour-step.tour-bottom .tour-arrow:before,
+    ngx-guided-tour .tour-step.tour-bottom-right .tour-arrow:before,
+    ngx-guided-tour .tour-step.tour-bottom-left .tour-arrow:before {
+      position: absolute
+    }
+
+    ngx-guided-tour .tour-step.tour-bottom .tour-block,
+    ngx-guided-tour .tour-step.tour-bottom-right .tour-block,
+    ngx-guided-tour .tour-step.tour-bottom-left .tour-block {
+      margin-top: 10px
+    }
+
+    ngx-guided-tour .tour-step.tour-top,
+    ngx-guided-tour .tour-step.tour-top-right,
+    ngx-guided-tour .tour-step.tour-top-left {
+      margin-bottom: 10px
+    }
+
+    ngx-guided-tour .tour-step.tour-top .tour-arrow:before,
+    ngx-guided-tour .tour-step.tour-top-right .tour-arrow:before,
+    ngx-guided-tour .tour-step.tour-top-left .tour-arrow:before {
+      position: absolute;
+      bottom: 0
+    }
+
+    ngx-guided-tour .tour-step.tour-top .tour-block,
+    ngx-guided-tour .tour-step.tour-top-right .tour-block,
+    ngx-guided-tour .tour-step.tour-top-left .tour-block {
+      margin-bottom: 10px
+    }
+
+    ngx-guided-tour .tour-step.tour-bottom .tour-arrow:before,
+    ngx-guided-tour .tour-step.tour-top .tour-arrow:before {
+      transform: translate(-50%);
+      left: 50%
+    }
+
+    ngx-guided-tour .tour-step.tour-bottom-right .tour-arrow:before,
+    ngx-guided-tour .tour-step.tour-top-right .tour-arrow:before {
+      transform: translate(-100%);
+      left: calc(100% - 5px)
+    }
+
+    ngx-guided-tour .tour-step.tour-bottom-left .tour-arrow:before,
+    ngx-guided-tour .tour-step.tour-top-left .tour-arrow:before {
+      left: 5px
+    }
+
+    ngx-guided-tour .tour-step.tour-left .tour-arrow:before {
+      position: absolute;
+      left: 100%;
+      transform: translate(-100%);
+      top: 5px
+    }
+
+    ngx-guided-tour .tour-step.tour-left .tour-block {
+      margin-right: 10px
+    }
+
+    ngx-guided-tour .tour-step.tour-right .tour-arrow:before {
+      position: absolute;
+      left: 0;
+      top: 5px
+    }
+
+    ngx-guided-tour .tour-step.tour-right .tour-block {
+      margin-left: 10px
+    }
+
+    ngx-guided-tour .tour-step .tour-block {
+      padding: 15px 25px
+    }
+
+    ngx-guided-tour .tour-step .tour-progress-indicator {
+      padding-bottom: 15px
+    }
+
+    ngx-guided-tour .tour-step .tour-title {
+      font-weight: 700 !important;
+      padding-bottom: 20px
+    }
+
+    ngx-guided-tour .tour-step h3.tour-title {
+      font-size: 20px
+    }
+
+    ngx-guided-tour .tour-step h2.tour-title {
+      font-size: 30px
+    }
+
+    ngx-guided-tour .tour-step .tour-content {
+      min-height: 80px;
+      padding-bottom: 30px;
+      font-size: 15px
+    }
+
+    ngx-guided-tour .tour-step .tour-buttons {
+      overflow: hidden
+    }
+
+    ngx-guided-tour .tour-step .tour-buttons button.link-button {
+      font-size: 15px;
+      font-weight: 700;
+      max-width: none !important;
+      cursor: pointer;
+      text-align: center;
+      white-space: nowrap;
+      vertical-align: middle;
+      border: 1px solid transparent;
+      line-height: 1.5;
+      background-color: transparent;
+      position: relative;
+      outline: none;
+      padding: 0 15px;
+      -webkit-appearance: button
+    }
+
+    ngx-guided-tour .tour-step .tour-buttons button.skip-button.link-button {
+      padding-left: 0;
+      border-left: 0
+    }
+
+    ngx-guided-tour .tour-step .tour-buttons .back-button {
+      float: right
+    }
+
+    ngx-guided-tour .tour-step .tour-buttons .next-button {
+      cursor: pointer;
+      border-radius: 1px;
+      float: right;
+      font-size: 14px;
+      border: none;
+      outline: none;
+      padding-left: 10px;
+      padding-right: 10px
+    }
+  </style>
+  <style>
+    .main-content[_ngcontent-ng-c3372894491] {
+      margin-left: 272px;
+      box-sizing: border-box
+    }
+
+    .stand-info-message[_ngcontent-ng-c3372894491] {
+      text-align: center;
+      position: fixed;
+      font-weight: 700;
+      background-color: #ffc90e;
+      color: #fff;
+      height: 30px;
+      line-height: 30px;
+      width: 100%;
+      z-index: 20
+    }
+  </style>
+  <style>
+    .p-message-wrapper {
+      display: flex;
+      align-items: center
+    }
+
+    .p-message-close {
+      display: flex;
+      align-items: center;
+      justify-content: center
+    }
+
+    .p-message-close.p-link {
+      margin-left: auto;
+      overflow: hidden;
+      position: relative
+    }
+
+    .p-messages .p-message.ng-animating {
+      overflow: hidden
+    }
+  </style>
+  <style>
+    .user-name[_ngcontent-ng-c3525282571] {
+      text-align: center
+    }
+
+    .user-name.user-full-name[_ngcontent-ng-c3525282571] {
+      display: none
+    }
+
+    .user-name.user-full-name.user-visible-name[_ngcontent-ng-c3525282571] {
+      display: block
+    }
+
+    .user-name.user-short-name[_ngcontent-ng-c3525282571] {
+      display: none
+    }
+
+    .user-name.user-short-name.user-hidden-name[_ngcontent-ng-c3525282571] {
+      display: block
+    }
+
+    @media only screen and (max-width: 1100px) {
+      .user-name.user-full-name[_ngcontent-ng-c3525282571] {
+        display: block
+      }
+
+      .user-name.user-full-name.user-visible-name[_ngcontent-ng-c3525282571] {
+        display: none
+      }
+
+      .user-name.user-short-name[_ngcontent-ng-c3525282571] {
+        display: block
+      }
+
+      .user-name.user-short-name.user-hidden-name[_ngcontent-ng-c3525282571] {
+        display: none
+      }
+    }
+  </style>
+  <style>
+    p-panelMenu .ui-state-active {
+      background-color: #f98941
+    }
+  </style>
+  <style>
+    .p-panelmenu .p-panelmenu-header-action {
+      display: flex;
+      align-items: center;
+      -webkit-user-select: none;
+      user-select: none;
+      cursor: pointer;
+      position: relative;
+      text-decoration: none
+    }
+
+    .p-panelmenu .p-panelmenu-header-action:focus {
+      z-index: 1
+    }
+
+    .p-panelmenu .p-submenu-list {
+      margin: 0;
+      padding: 0;
+      list-style: none
+    }
+
+    .p-panelmenu .p-menuitem-link {
+      display: flex;
+      align-items: center;
+      -webkit-user-select: none;
+      user-select: none;
+      cursor: pointer;
+      text-decoration: none;
+      position: relative;
+      overflow: hidden
+    }
+
+    .p-panelmenu .p-menuitem-text {
+      line-height: 1
+    }
+
+    .p-panelmenu-expanded.p-toggleable-content:not(.ng-animating),
+    .p-panelmenu .p-submenu-expanded:not(.ng-animating) {
+      overflow: visible
+    }
+
+    .p-panelmenu .p-toggleable-content,
+    .p-panelmenu .p-submenu-list {
+      overflow: hidden
+    }
+  </style>
+  <style>
+    [_nghost-ng-c2977979812] {
+      display: block;
+      padding: 20px;
+      width: 100%;
+      height: 100%;
+      overflow: auto
+    }
+
+    [_nghost-ng-c2977979812] header[_ngcontent-ng-c2977979812] {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px
+    }
+
+    [_nghost-ng-c2977979812] header[_ngcontent-ng-c2977979812] h1[_ngcontent-ng-c2977979812],
+    [_nghost-ng-c2977979812] header[_ngcontent-ng-c2977979812] h2[_ngcontent-ng-c2977979812] {
+      font-size: 24px;
+      font-weight: 400;
+      margin: 0
+    }
+
+    [_nghost-ng-c2977979812] .actions[_ngcontent-ng-c2977979812] {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px
+    }
+  </style>
+  <style>
+    [_nghost-ng-c3577866740] {
+      display: flex;
+      align-items: center;
+      margin: 16px 0
+    }
+  </style>
+  <style>
+    [_nghost-ng-c3022157315] {
+      margin-top: 16px;
+      display: block
+    }
+
+    [_nghost-ng-c3022157315] .p-datatable-header {
+      padding: 8px
+    }
+
+    [_nghost-ng-c3022157315] p-table td {
+      overflow-wrap: anywhere
+    }
+
+    [_nghost-ng-c3022157315] .table-header[_ngcontent-ng-c3022157315] {
+      display: flex;
+      justify-content: flex-end
+    }
+
+    [_nghost-ng-c3022157315] th[_ngcontent-ng-c3022157315] {
+      height: 50px
+    }
+
+    [_nghost-ng-c3022157315] .col[_ngcontent-ng-c3022157315] {
+      padding: 8px 16px
+    }
+
+    [_nghost-ng-c3022157315] .table-small[_ngcontent-ng-c3022157315] .col[_ngcontent-ng-c3022157315] {
+      padding: 4px 8px;
+      font-size: 12px
+    }
+
+    [_nghost-ng-c3022157315] .table-small[_ngcontent-ng-c3022157315] .p-paginator-current {
+      font-size: 12px
+    }
+
+    [_nghost-ng-c3022157315] .table-small[_ngcontent-ng-c3022157315] .p-paginator-first,
+    [_nghost-ng-c3022157315] .table-small[_ngcontent-ng-c3022157315] .p-paginator-prev,
+    [_nghost-ng-c3022157315] .table-small[_ngcontent-ng-c3022157315] .p-paginator-next,
+    [_nghost-ng-c3022157315] .table-small[_ngcontent-ng-c3022157315] .p-paginator-last,
+    [_nghost-ng-c3022157315] .table-small[_ngcontent-ng-c3022157315] .p-paginator-page {
+      min-width: 30px !important;
+      height: 30px !important;
+      font-size: 12px
+    }
+
+    [_nghost-ng-c3022157315] .table-small[_ngcontent-ng-c3022157315] .p-dropdown {
+      height: auto
+    }
+
+    [_nghost-ng-c3022157315] .table-small[_ngcontent-ng-c3022157315] .p-inputtext {
+      font-size: 12px
+    }
+
+    [_nghost-ng-c3022157315] .text-left[_ngcontent-ng-c3022157315] {
+      text-align: left
+    }
+
+    [_nghost-ng-c3022157315] .text-center[_ngcontent-ng-c3022157315] {
+      text-align: center;
+      justify-content: center
+    }
+
+    [_nghost-ng-c3022157315] .text-right[_ngcontent-ng-c3022157315] {
+      text-align: right
+    }
+
+    [_nghost-ng-c3022157315] .long-col[_ngcontent-ng-c3022157315] {
+      width: 40%;
+      min-width: 40%
+    }
+
+    [_nghost-ng-c3022157315] .medium-col[_ngcontent-ng-c3022157315] {
+      width: 25%
+    }
+
+    [_nghost-ng-c3022157315] .short-col[_ngcontent-ng-c3022157315] {
+      width: 7%;
+      max-width: 7%;
+      min-width: 7%
+    }
+
+    [_nghost-ng-c3022157315] .empty_message[_ngcontent-ng-c3022157315] {
+      display: flex;
+      flex-direction: column;
+      width: 100%
+    }
+
+    [_nghost-ng-c3022157315] .empty_message__title[_ngcontent-ng-c3022157315] {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      margin: 48px auto;
+      font-size: 18px
+    }
+
+    [_nghost-ng-c3022157315] .empty_message__info[_ngcontent-ng-c3022157315] {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 400;
+      margin-bottom: 48px
+    }
+
+    [_nghost-ng-c3022157315] .subname[_ngcontent-ng-c3022157315] {
+      color: #777
+    }
+
+    [_nghost-ng-c3022157315] .preserve-spaces[_ngcontent-ng-c3022157315] {
+      white-space: pre-wrap
+    }
+
+    [_nghost-ng-c3022157315] .sort-icon-wrapper[_ngcontent-ng-c3022157315] {
+      display: inline-flex;
+      align-items: center
+    }
+
+    [_nghost-ng-c3022157315] .cursor_pointer[_ngcontent-ng-c3022157315] {
+      cursor: pointer
+    }
+
+    [_nghost-ng-c3022157315] .unassigned-owner[_ngcontent-ng-c3022157315] {
+      opacity: .6
+    }
+  </style>
+  <style>
+    [_nghost-ng-c1670201489] {
+      display: block
+    }
+
+    .form-wrapper[_ngcontent-ng-c1670201489] {
+      display: grid;
+      background-color: #f8f9fa;
+      padding: 24px 20px;
+      border: 1px solid #e9ecef;
+      overflow: hidden;
+      width: 100%;
+      gap: 8px
+    }
+
+    .button-wrapper[_ngcontent-ng-c1670201489] {
+      display: flex;
+      justify-content: flex-end;
+      align-items: start
+    }
+
+    .reset-button[_ngcontent-ng-c1670201489] {
+      margin-left: 8px
+    }
+  </style>
+  <style>
+    .p-splitbutton {
+      display: inline-flex;
+      position: relative
+    }
+
+    .p-splitbutton .p-splitbutton-defaultbutton,
+    .p-splitbutton.p-button-rounded>.p-splitbutton-defaultbutton.p-button,
+    .p-splitbutton.p-button-outlined>.p-splitbutton-defaultbutton.p-button {
+      flex: 1 1 auto;
+      border-top-right-radius: 0;
+      border-bottom-right-radius: 0;
+      border-right: 0 none
+    }
+
+    .p-splitbutton-menubutton,
+    .p-splitbutton.p-button-rounded>.p-splitbutton-menubutton.p-button,
+    .p-splitbutton.p-button-outlined>.p-splitbutton-menubutton.p-button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-top-left-radius: 0;
+      border-bottom-left-radius: 0
+    }
+
+    .p-splitbutton .p-menu {
+      min-width: 100%
+    }
+
+    .p-fluid .p-splitbutton {
+      display: flex
+    }
+  </style>
+  <style>
+    .p-tieredmenu-overlay {
+      position: absolute;
+      top: 0;
+      left: 0
+    }
+
+    .p-tieredmenu ul {
+      margin: 0;
+      padding: 0;
+      list-style: none
+    }
+
+    .p-tieredmenu .p-submenu-list {
+      position: absolute;
+      min-width: 100%;
+      z-index: 1;
+      display: none
+    }
+
+    .p-tieredmenu .p-menuitem-link {
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+      overflow: hidden;
+      position: relative
+    }
+
+    .p-tieredmenu .p-menuitem-text {
+      line-height: 1
+    }
+
+    .p-tieredmenu .p-menuitem {
+      position: relative
+    }
+
+    .p-tieredmenu .p-menuitem-link .p-submenu-icon:not(svg) {
+      margin-left: auto
+    }
+
+    .p-tieredmenu .p-menuitem-link .p-icon-wrapper {
+      margin-left: auto
+    }
+
+    .p-tieredmenu .p-menuitem-active>p-tieredmenusub>.p-submenu-list {
+      display: block;
+      left: 100%;
+      top: 0
+    }
+
+    .p-tieredmenu .p-menuitem-active>p-tieredmenusub>.p-submenu-list.p-submenu-list-flipped {
+      left: -100%
+    }
+  </style>
+  <style>
+    .p-datatable {
+      position: relative
+    }
+
+    .p-datatable>.p-datatable-wrapper {
+      overflow: auto
+    }
+
+    .p-datatable-table {
+      border-spacing: 0px;
+      width: 100%
+    }
+
+    .p-datatable .p-sortable-column {
+      cursor: pointer;
+      -webkit-user-select: none;
+      user-select: none
+    }
+
+    .p-datatable .p-sortable-column .p-column-title,
+    .p-datatable .p-sortable-column .p-sortable-column-icon,
+    .p-datatable .p-sortable-column .p-sortable-column-badge {
+      vertical-align: middle
+    }
+
+    .p-datatable .p-sortable-column .p-icon-wrapper {
+      display: inline
+    }
+
+    .p-datatable .p-sortable-column .p-sortable-column-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center
+    }
+
+    .p-datatable-hoverable-rows .p-selectable-row {
+      cursor: pointer
+    }
+
+    .p-datatable-scrollable>.p-datatable-wrapper {
+      position: relative
+    }
+
+    .p-datatable-scrollable-table>.p-datatable-thead {
+      position: sticky;
+      top: 0;
+      z-index: 1
+    }
+
+    .p-datatable-scrollable-table>.p-datatable-frozen-tbody {
+      position: sticky;
+      z-index: 1
+    }
+
+    .p-datatable-scrollable-table>.p-datatable-tfoot {
+      position: sticky;
+      bottom: 0;
+      z-index: 1
+    }
+
+    .p-datatable-scrollable .p-frozen-column {
+      position: sticky;
+      background: inherit
+    }
+
+    .p-datatable-scrollable th.p-frozen-column {
+      z-index: 1
+    }
+
+    .p-datatable-flex-scrollable {
+      display: flex;
+      flex-direction: column;
+      height: 100%
+    }
+
+    .p-datatable-flex-scrollable>.p-datatable-wrapper {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      height: 100%
+    }
+
+    .p-datatable-scrollable-table>.p-datatable-tbody>.p-rowgroup-header {
+      position: sticky;
+      z-index: 1
+    }
+
+    .p-datatable-resizable-table>.p-datatable-thead>tr>th,
+    .p-datatable-resizable-table>.p-datatable-tfoot>tr>td,
+    .p-datatable-resizable-table>.p-datatable-tbody>tr>td {
+      overflow: hidden;
+      white-space: nowrap
+    }
+
+    .p-datatable-resizable-table>.p-datatable-thead>tr>th.p-resizable-column:not(.p-frozen-column) {
+      background-clip: padding-box;
+      position: relative
+    }
+
+    .p-datatable-resizable-table-fit>.p-datatable-thead>tr>th.p-resizable-column:last-child .p-column-resizer {
+      display: none
+    }
+
+    .p-datatable .p-column-resizer {
+      display: block;
+      position: absolute !important;
+      top: 0;
+      right: 0;
+      margin: 0;
+      width: .5rem;
+      height: 100%;
+      padding: 0;
+      cursor: col-resize;
+      border: 1px solid transparent
+    }
+
+    .p-datatable .p-column-resizer-helper {
+      width: 1px;
+      position: absolute;
+      z-index: 10;
+      display: none
+    }
+
+    .p-datatable .p-row-editor-init,
+    .p-datatable .p-row-editor-save,
+    .p-datatable .p-row-editor-cancel,
+    .p-datatable .p-row-toggler {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      position: relative
+    }
+
+    .p-datatable-reorder-indicator-up,
+    .p-datatable-reorder-indicator-down {
+      position: absolute
+    }
+
+    .p-datatable-reorderablerow-handle,
+    [pReorderableColumn] {
+      cursor: move
+    }
+
+    .p-datatable .p-datatable-loading-overlay {
+      position: absolute;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2
+    }
+
+    .p-column-filter-row {
+      display: flex;
+      align-items: center;
+      width: 100%
+    }
+
+    .p-column-filter-menu {
+      display: inline-flex
+    }
+
+    .p-column-filter-row p-columnfilterformelement {
+      flex: 1 1 auto;
+      width: 1%
+    }
+
+    .p-column-filter-menu-button,
+    .p-column-filter-clear-button {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      text-decoration: none;
+      overflow: hidden;
+      position: relative
+    }
+
+    .p-column-filter-overlay {
+      position: absolute;
+      top: 0;
+      left: 0
+    }
+
+    .p-column-filter-row-items {
+      margin: 0;
+      padding: 0;
+      list-style: none
+    }
+
+    .p-column-filter-row-item {
+      cursor: pointer
+    }
+
+    .p-column-filter-add-button,
+    .p-column-filter-remove-button {
+      justify-content: center
+    }
+
+    .p-column-filter-add-button .p-button-label,
+    .p-column-filter-remove-button .p-button-label {
+      flex-grow: 0
+    }
+
+    .p-column-filter-buttonbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between
+    }
+
+    .p-column-filter-buttonbar .p-button {
+      width: auto
+    }
+
+    .p-datatable-tbody>tr>td>.p-column-title {
+      display: none
+    }
+
+    .p-datatable-scroller-spacer {
+      display: flex
+    }
+
+    .p-datatable .p-scroller .p-scroller-loading {
+      transform: none !important;
+      min-height: 0;
+      position: sticky;
+      top: 0;
+      left: 0
+    }
+  </style>
+  <style>
+    .cdk-overlay-container,
+    .cdk-global-overlay-wrapper {
+      pointer-events: none;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%
+    }
+
+    .cdk-overlay-container {
+      position: fixed;
+      z-index: 1000
+    }
+
+    .cdk-overlay-container:empty {
+      display: none
+    }
+
+    .cdk-global-overlay-wrapper {
+      display: flex;
+      position: absolute;
+      z-index: 1000
+    }
+
+    .cdk-overlay-pane {
+      position: absolute;
+      pointer-events: auto;
+      box-sizing: border-box;
+      z-index: 1000;
+      display: flex;
+      max-width: 100%;
+      max-height: 100%
+    }
+
+    .cdk-overlay-backdrop {
+      position: absolute;
+      inset: 0;
+      z-index: 1000;
+      pointer-events: auto;
+      -webkit-tap-highlight-color: transparent;
+      transition: opacity .4s cubic-bezier(.25, .8, .25, 1);
+      opacity: 0
+    }
+
+    .cdk-overlay-backdrop.cdk-overlay-backdrop-showing {
+      opacity: 1
+    }
+
+    .cdk-high-contrast-active .cdk-overlay-backdrop.cdk-overlay-backdrop-showing {
+      opacity: .6
+    }
+
+    .cdk-overlay-dark-backdrop {
+      background: rgba(0, 0, 0, .32)
+    }
+
+    .cdk-overlay-transparent-backdrop {
+      transition: visibility 1ms linear, opacity 1ms linear;
+      visibility: hidden;
+      opacity: 1
+    }
+
+    .cdk-overlay-transparent-backdrop.cdk-overlay-backdrop-showing {
+      opacity: 0;
+      visibility: visible
+    }
+
+    .cdk-overlay-backdrop-noop-animation {
+      transition: none
+    }
+
+    .cdk-overlay-connected-position-bounding-box {
+      position: absolute;
+      z-index: 1000;
+      display: flex;
+      flex-direction: column;
+      min-width: 1px;
+      min-height: 1px
+    }
+
+    .cdk-global-scrollblock {
+      position: fixed;
+      width: 100%;
+      overflow-y: scroll
+    }
+
+    modeus-select-form.ng-invalid.ng-dirty .modeus-select-wrapper {
+      border-color: #f44336
+    }
+
+    .modeus-select-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 100%;
+      padding: 8px;
+      background-color: #fff;
+      border: 1px solid #ced4da;
+      border-radius: 3px;
+      transition: all .3s;
+      overflow: hidden
+    }
+
+    .modeus-select-wrapper:hover:not(.disabled) {
+      cursor: pointer;
+      border-color: #2196f3
+    }
+
+    .modeus-select-wrapper.disabled {
+      opacity: .5
+    }
+
+    .modeus-select-wrapper .p-checkbox-label {
+      font-size: 14px;
+      opacity: .7
+    }
+
+    .modeus-select-wrapper .modeus-select-label {
+      display: flex;
+      margin-right: auto;
+      padding-right: 4px;
+      color: #495057;
+      font-size: 14px;
+      flex-direction: column
+    }
+
+    .modeus-select-wrapper .modeus-select-label .modeus-select-placeholder {
+      color: #6c757d
+    }
+
+    .modeus-select-wrapper .modeus-select-trigger,
+    .modeus-select-wrapper .modeus-select-clear {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+      padding-right: 4px;
+      color: #7c909b
+    }
+
+    .modeus-select-panel {
+      display: flex;
+      justify-content: start;
+      flex-direction: column;
+      width: 100%;
+      max-height: 255px;
+      margin-top: 4px;
+      z-index: 1001;
+      position: static;
+      overflow: hidden;
+      background-color: #fff;
+      border-radius: 3px;
+      box-sizing: border-box;
+      box-shadow: 0 2px 4px -1px #0003, 0 4px 5px #00000024, 0 1px 10px #0000001f
+    }
+
+    .modeus-select-panel .modeus-select-header {
+      display: flex;
+      flex-direction: column;
+      row-gap: 8px;
+      padding: 8px 16px;
+      color: #495057;
+      background-color: #f8f9fa
+    }
+
+    .modeus-select-panel .modeus-select-checkboxes {
+      display: flex;
+      flex-direction: column;
+      row-gap: 4px
+    }
+
+    .modeus-select-panel .modeus-select-options {
+      width: 100%;
+      max-height: 255px;
+      flex-grow: 1;
+      margin: 0;
+      padding: 0;
+      list-style-type: none;
+      overflow-y: auto
+    }
+
+    .modeus-select-panel .modeus-select-options .modeus-select-option {
+      width: 100%;
+      padding: 8px 16px;
+      color: #495057;
+      font-size: 14px;
+      cursor: pointer
+    }
+
+    .modeus-select-panel .modeus-select-options .modeus-select-option:hover {
+      background-color: #e9ecef
+    }
+
+    .modeus-select-panel .modeus-select-options .modeus-select-option .modeus-select-label {
+      width: 100%;
+      overflow-x: hidden;
+      text-overflow: ellipsis
+    }
+
+    .modeus-select-panel .modeus-select-empty-message {
+      display: flex;
+      justify-content: flex-start;
+      width: 100%;
+      margin: 8px 0;
+      padding: 8px 16px;
+      font-size: 14px;
+      color: #495057
+    }
+
+    .modeus-select-detail {
+      color: #777;
+      white-space: pre-line
+    }
+
+    .cdk-overlay-container {
+      z-index: 10000
+    }
+  </style>
+  <style>
+    [_nghost-ng-c1433083312] {
+      display: block;
+      width: 100%
+    }
+
+    .ng-invalid.ng-dirty[_nghost-ng-c1433083312] input {
+      border-color: #f44336 !important
+    }
+  </style>
+  <style>
+    [_nghost-ng-c866088042] {
+      display: block;
+      width: 100%
+    }
+
+    [_nghost-ng-c866088042] .reset-btn[_ngcontent-ng-c866088042] {
+      margin-right: 4px;
+      transition: color .3s;
+      cursor: pointer
+    }
+
+    [_nghost-ng-c866088042] .reset-btn[_ngcontent-ng-c866088042]:hover {
+      color: #2196f3
+    }
+  </style>
+  <style>
+    [_nghost-ng-c2255998434] .custom.p-multiselect {
+      width: 100%
+    }
+
+    [_nghost-ng-c2255998434] .p-chip.selected-value {
+      background: var(--primary-color);
+      color: var(--primary-color-text)
+    }
+
+    [_nghost-ng-c2255998434] .p-chip.selected-value .p-chip-text {
+      margin: 2px 0
+    }
+
+    .ng-invalid.ng-dirty[_nghost-ng-c2255998434] .p-multiselect {
+      border-color: #f44336 !important
+    }
+
+    [_nghost-ng-c2255998434] .selected[_ngcontent-ng-c2255998434] {
+      display: flex;
+      width: 100%;
+      align-items: center
+    }
+
+    [_nghost-ng-c2255998434] .selected__values[_ngcontent-ng-c2255998434] {
+      flex-grow: 1
+    }
+
+    [_nghost-ng-c2255998434] .placeholder[_ngcontent-ng-c2255998434],
+    [_nghost-ng-c2255998434] .selected-values[_ngcontent-ng-c2255998434] {
+      display: flex;
+      justify-content: flex-start;
+      flex-grow: 1;
+      padding: 0
+    }
+
+    [_nghost-ng-c2255998434] .selected-values[_ngcontent-ng-c2255998434] {
+      flex-wrap: wrap;
+      gap: 4px
+    }
+
+    .header-wrapper[_ngcontent-ng-c2255998434] {
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      row-gap: 8px
+    }
+
+    .header-wrapper[_ngcontent-ng-c2255998434] .p-checkbox {
+      margin-right: 0
+    }
+
+    .checkboxes[_ngcontent-ng-c2255998434] {
+      display: flex;
+      flex-direction: column;
+      row-gap: 4px
+    }
+
+    .label-wrapper[_ngcontent-ng-c2255998434] {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden
+    }
+
+    .label[_ngcontent-ng-c2255998434] {
+      font-size: 14px;
+      overflow: hidden;
+      text-overflow: ellipsis
+    }
+
+    .label-detail[_ngcontent-ng-c2255998434] {
+      font-size: 14px;
+      color: #777;
+      white-space: pre-line
+    }
+  </style>
+  <style>
+    .p-multiselect {
+      display: inline-flex;
+      cursor: pointer;
+      position: relative;
+      -webkit-user-select: none;
+      user-select: none
+    }
+
+    .p-multiselect-trigger {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0
+    }
+
+    .p-multiselect-label-container {
+      overflow: hidden;
+      flex: 1 1 auto;
+      cursor: pointer
+    }
+
+    .p-multiselect-label {
+      display: block;
+      white-space: nowrap;
+      cursor: pointer;
+      overflow: hidden;
+      text-overflow: ellipsis
+    }
+
+    .p-multiselect-label-empty {
+      overflow: hidden;
+      visibility: hidden
+    }
+
+    .p-multiselect-token {
+      cursor: default;
+      display: inline-flex;
+      align-items: center;
+      flex: 0 0 auto
+    }
+
+    .p-multiselect-token-icon {
+      cursor: pointer
+    }
+
+    .p-multiselect-items-wrapper {
+      overflow: auto
+    }
+
+    .p-multiselect-items {
+      margin: 0;
+      padding: 0;
+      list-style-type: none
+    }
+
+    .p-multiselect-item {
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      font-weight: 400;
+      white-space: nowrap;
+      position: relative;
+      overflow: hidden
+    }
+
+    .p-multiselect-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between
+    }
+
+    .p-multiselect-filter-container {
+      position: relative;
+      flex: 1 1 auto
+    }
+
+    .p-multiselect-filter-icon {
+      position: absolute;
+      top: 50%;
+      margin-top: -.5rem
+    }
+
+    .p-multiselect-filter-container .p-inputtext {
+      width: 100%
+    }
+
+    .p-multiselect-close {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      overflow: hidden;
+      position: relative
+    }
+
+    .p-fluid .p-multiselect {
+      display: flex
+    }
+
+    .p-multiselect-clear-icon {
+      position: absolute;
+      top: 50%;
+      margin-top: -.5rem;
+      cursor: pointer
+    }
+
+    .p-multiselect-clearable {
+      position: relative
+    }
+  </style>
+  <style>
+    .p-overlay {
+      position: absolute;
+      top: 0;
+      left: 0
+    }
+
+    .p-overlay-modal {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%
+    }
+
+    .p-overlay-content {
+      transform-origin: inherit
+    }
+
+    .p-overlay-modal>.p-overlay-content {
+      z-index: 1;
+      width: 90%
+    }
+
+    .p-overlay-top {
+      align-items: flex-start
+    }
+
+    .p-overlay-top-start {
+      align-items: flex-start;
+      justify-content: flex-start
+    }
+
+    .p-overlay-top-end {
+      align-items: flex-start;
+      justify-content: flex-end
+    }
+
+    .p-overlay-bottom {
+      align-items: flex-end
+    }
+
+    .p-overlay-bottom-start {
+      align-items: flex-end;
+      justify-content: flex-start
+    }
+
+    .p-overlay-bottom-end {
+      align-items: flex-end;
+      justify-content: flex-end
+    }
+
+    .p-overlay-left {
+      justify-content: flex-start
+    }
+
+    .p-overlay-left-start {
+      justify-content: flex-start;
+      align-items: flex-start
+    }
+
+    .p-overlay-left-end {
+      justify-content: flex-start;
+      align-items: flex-end
+    }
+
+    .p-overlay-right {
+      justify-content: flex-end
+    }
+
+    .p-overlay-right-start {
+      justify-content: flex-end;
+      align-items: flex-start
+    }
+
+    .p-overlay-right-end {
+      justify-content: flex-end;
+      align-items: flex-end
+    }
+  </style>
+  <style>
+    .ng-invalid.ng-dirty[_nghost-ng-c2938943746] .custom-p-calendar .p-inputtext {
+      border-color: #f44336 !important
+    }
+  </style>
+  <style>
+    .p-calendar {
+      position: relative;
+      display: inline-flex;
+      max-width: 100%
+    }
+
+    .p-calendar .p-inputtext {
+      flex: 1 1 auto;
+      width: 1%
+    }
+
+    .p-calendar-w-btn .p-inputtext {
+      border-top-right-radius: 0;
+      border-bottom-right-radius: 0
+    }
+
+    .p-calendar-w-btn .p-datepicker-trigger {
+      border-top-left-radius: 0;
+      border-bottom-left-radius: 0
+    }
+
+    .p-fluid .p-calendar {
+      display: flex
+    }
+
+    .p-fluid .p-calendar .p-inputtext {
+      width: 1%
+    }
+
+    .p-calendar .p-datepicker {
+      min-width: 100%
+    }
+
+    .p-datepicker {
+      width: auto;
+      position: absolute;
+      top: 0;
+      left: 0
+    }
+
+    .p-datepicker-inline {
+      display: inline-block;
+      position: static;
+      overflow-x: auto
+    }
+
+    .p-datepicker-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between
+    }
+
+    .p-datepicker-header .p-datepicker-title {
+      margin: 0 auto
+    }
+
+    .p-datepicker-prev,
+    .p-datepicker-next {
+      cursor: pointer;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      position: relative
+    }
+
+    .p-datepicker-multiple-month .p-datepicker-group-container .p-datepicker-group {
+      flex: 1 1 auto
+    }
+
+    .p-datepicker-multiple-month .p-datepicker-group-container {
+      display: flex
+    }
+
+    .p-datepicker table {
+      width: 100%;
+      border-collapse: collapse
+    }
+
+    .p-datepicker td>span {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      margin: 0 auto;
+      overflow: hidden;
+      position: relative
+    }
+
+    .p-monthpicker-month {
+      width: 33.3%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      overflow: hidden;
+      position: relative
+    }
+
+    .p-datepicker-buttonbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center
+    }
+
+    .p-timepicker {
+      display: flex;
+      justify-content: center;
+      align-items: center
+    }
+
+    .p-timepicker button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      overflow: hidden;
+      position: relative
+    }
+
+    .p-timepicker>div {
+      display: flex;
+      align-items: center;
+      flex-direction: column
+    }
+
+    .p-datepicker-touch-ui,
+    .p-calendar .p-datepicker-touch-ui {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      min-width: 80vw;
+      transform: translate(-50%, -50%)
+    }
+
+    .p-yearpicker-year {
+      width: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      overflow: hidden;
+      position: relative
+    }
+
+    .p-calendar-clear-icon {
+      position: absolute;
+      top: 50%;
+      margin-top: -.5rem;
+      cursor: pointer
+    }
+
+    .p-calendar-clearable {
+      position: relative
+    }
+  </style>
+  <style>
+    .p-checkbox {
+      display: inline-flex;
+      cursor: pointer;
+      -webkit-user-select: none;
+      user-select: none;
+      vertical-align: bottom;
+      position: relative
+    }
+
+    .p-checkbox-disabled {
+      cursor: default !important;
+      pointer-events: none
+    }
+
+    .p-checkbox-box {
+      display: flex;
+      justify-content: center;
+      align-items: center
+    }
+
+    p-checkbox {
+      display: inline-flex;
+      vertical-align: bottom;
+      align-items: center
+    }
+
+    .p-checkbox-label {
+      line-height: 1
+    }
+  </style>
+  <style>
+    .p-paginator {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap
+    }
+
+    .p-paginator-left-content {
+      margin-right: auto
+    }
+
+    .p-paginator-right-content {
+      margin-left: auto
+    }
+
+    .p-paginator-page,
+    .p-paginator-next,
+    .p-paginator-last,
+    .p-paginator-first,
+    .p-paginator-prev,
+    .p-paginator-current {
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 1;
+      -webkit-user-select: none;
+      user-select: none;
+      overflow: hidden;
+      position: relative
+    }
+
+    .p-paginator-element:focus {
+      z-index: 1;
+      position: relative
+    }
+  </style>
+  <style>
+    .p-dropdown {
+      display: inline-flex;
+      cursor: pointer;
+      position: relative;
+      -webkit-user-select: none;
+      user-select: none
+    }
+
+    .p-dropdown-clear-icon {
+      position: absolute;
+      top: 50%;
+      margin-top: -.5rem
+    }
+
+    .p-dropdown-trigger {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0
+    }
+
+    .p-dropdown-label {
+      display: block;
+      white-space: nowrap;
+      overflow: hidden;
+      flex: 1 1 auto;
+      width: 1%;
+      text-overflow: ellipsis;
+      cursor: pointer
+    }
+
+    .p-dropdown-label-empty {
+      overflow: hidden;
+      visibility: hidden
+    }
+
+    input.p-dropdown-label {
+      cursor: default
+    }
+
+    .p-dropdown-items-wrapper {
+      overflow: auto
+    }
+
+    .p-dropdown-item {
+      cursor: pointer;
+      font-weight: 400;
+      white-space: nowrap;
+      position: relative;
+      overflow: hidden
+    }
+
+    .p-dropdown-items {
+      margin: 0;
+      padding: 0;
+      list-style-type: none
+    }
+
+    .p-dropdown-filter {
+      width: 100%
+    }
+
+    .p-dropdown-filter-container {
+      position: relative
+    }
+
+    .p-dropdown-filter-icon {
+      position: absolute;
+      top: 50%;
+      margin-top: -.5rem
+    }
+
+    .p-fluid .p-dropdown {
+      display: flex
+    }
+
+    .p-fluid .p-dropdown .p-dropdown-label {
+      width: 1%
+    }
+  </style>
+  <style>
+    .p-menu-overlay {
+      position: absolute;
+      top: 0;
+      left: 0
+    }
+
+    .p-menu ul {
+      margin: 0;
+      padding: 0;
+      list-style: none
+    }
+
+    .p-menu .p-submenu-header {
+      align-items: center
+    }
+
+    .p-menu .p-menuitem-link {
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+      overflow: hidden;
+      position: relative
+    }
+
+    .p-menu .p-menuitem-text {
+      line-height: 1
+    }
+  </style>
+  <style>
+    [_nghost-ng-c2523610110] {
+      display: block;
+      width: 100%
+    }
+  </style>
+  <style>
+    .p-chip {
+      display: inline-flex;
+      align-items: center
+    }
+
+    .p-chip-text,
+    .p-chip-icon.pi,
+    .pi-chip-remove-icon.pi {
+      line-height: 1.5
+    }
+
+    .pi-chip-remove-icon {
+      cursor: pointer
+    }
+
+    .p-chip img {
+      border-radius: 50%
+    }
+  </style>
+  <style>
+    [_nghost-ng-c3121574162] {
+      display: block;
+      padding: 20px;
+      width: 100%;
+      height: 100%;
+      overflow: auto
+    }
+
+    [_nghost-ng-c3121574162] header[_ngcontent-ng-c3121574162] {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px
+    }
+
+    [_nghost-ng-c3121574162] header[_ngcontent-ng-c3121574162] h1[_ngcontent-ng-c3121574162],
+    [_nghost-ng-c3121574162] header[_ngcontent-ng-c3121574162] h2[_ngcontent-ng-c3121574162] {
+      font-size: 24px;
+      font-weight: 400;
+      margin: 0
+    }
+
+    [_nghost-ng-c3121574162] p-breadcrumb[_ngcontent-ng-c3121574162] {
+      display: block;
+      margin-bottom: 8px
+    }
+
+    [_nghost-ng-c3121574162] header[_ngcontent-ng-c3121574162] h2[_ngcontent-ng-c3121574162] {
+      display: flex;
+      align-items: center
+    }
+
+    [_nghost-ng-c3121574162] .actions[_ngcontent-ng-c3121574162] {
+      display: flex;
+      justify-content: flex-end;
+      align-items: flex-end
+    }
+
+    [_nghost-ng-c3121574162] .filters[_ngcontent-ng-c3121574162] {
+      display: block;
+      margin-top: 20px
+    }
+
+    [_nghost-ng-c3121574162] .partial-plan__subheader[_ngcontent-ng-c3121574162] {
+      display: flex;
+      justify-content: space-between
+    }
+
+    [_nghost-ng-c3121574162] .partial-plan__info[_ngcontent-ng-c3121574162] {
+      display: flex
+    }
+
+    [_nghost-ng-c3121574162] .partial-plan__block[_ngcontent-ng-c3121574162] {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      margin-right: 64px;
+      height: 100%
+    }
+
+    [_nghost-ng-c3121574162] .partial-plan__label[_ngcontent-ng-c3121574162] {
+      font-size: 14px;
+      color: #7c909b;
+      margin-bottom: 12px
+    }
+
+    [_nghost-ng-c3121574162] .partial-plan__value[_ngcontent-ng-c3121574162] {
+      font-size: 14px
+    }
+  </style>
+  <style>
+    [_nghost-ng-c4040428763] {
+      display: block;
+      margin: 16px 0
+    }
+  </style>
+  <style>
+    [_nghost-ng-c1063173828] {
+      margin-top: 16px;
+      display: block
+    }
+
+    [_nghost-ng-c1063173828] .p-datatable-header {
+      padding: 8px
+    }
+
+    [_nghost-ng-c1063173828] p-table td {
+      overflow-wrap: anywhere
+    }
+
+    [_nghost-ng-c1063173828] .table-header[_ngcontent-ng-c1063173828] {
+      display: flex;
+      justify-content: flex-end
+    }
+
+    [_nghost-ng-c1063173828] th[_ngcontent-ng-c1063173828] {
+      height: 50px
+    }
+
+    [_nghost-ng-c1063173828] .col[_ngcontent-ng-c1063173828] {
+      padding: 8px 16px
+    }
+
+    [_nghost-ng-c1063173828] .table-small[_ngcontent-ng-c1063173828] .col[_ngcontent-ng-c1063173828] {
+      padding: 4px 8px;
+      font-size: 12px
+    }
+
+    [_nghost-ng-c1063173828] .table-small[_ngcontent-ng-c1063173828] .p-paginator-current {
+      font-size: 12px
+    }
+
+    [_nghost-ng-c1063173828] .table-small[_ngcontent-ng-c1063173828] .p-paginator-first,
+    [_nghost-ng-c1063173828] .table-small[_ngcontent-ng-c1063173828] .p-paginator-prev,
+    [_nghost-ng-c1063173828] .table-small[_ngcontent-ng-c1063173828] .p-paginator-next,
+    [_nghost-ng-c1063173828] .table-small[_ngcontent-ng-c1063173828] .p-paginator-last,
+    [_nghost-ng-c1063173828] .table-small[_ngcontent-ng-c1063173828] .p-paginator-page {
+      min-width: 30px !important;
+      height: 30px !important;
+      font-size: 12px
+    }
+
+    [_nghost-ng-c1063173828] .table-small[_ngcontent-ng-c1063173828] .p-dropdown {
+      height: auto
+    }
+
+    [_nghost-ng-c1063173828] .table-small[_ngcontent-ng-c1063173828] .p-inputtext {
+      font-size: 12px
+    }
+
+    [_nghost-ng-c1063173828] .text-left[_ngcontent-ng-c1063173828] {
+      text-align: left
+    }
+
+    [_nghost-ng-c1063173828] .text-center[_ngcontent-ng-c1063173828] {
+      text-align: center;
+      justify-content: center
+    }
+
+    [_nghost-ng-c1063173828] .text-right[_ngcontent-ng-c1063173828] {
+      text-align: right
+    }
+
+    [_nghost-ng-c1063173828] .long-col[_ngcontent-ng-c1063173828] {
+      width: 40%;
+      min-width: 40%
+    }
+
+    [_nghost-ng-c1063173828] .medium-col[_ngcontent-ng-c1063173828] {
+      width: 25%
+    }
+
+    [_nghost-ng-c1063173828] .short-col[_ngcontent-ng-c1063173828] {
+      width: 5%;
+      max-width: 5%;
+      min-width: 5%
+    }
+
+    [_nghost-ng-c1063173828] .empty_message[_ngcontent-ng-c1063173828] {
+      display: flex;
+      flex-direction: column;
+      width: 100%
+    }
+
+    [_nghost-ng-c1063173828] .empty_message__title[_ngcontent-ng-c1063173828] {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      margin: 48px auto;
+      font-size: 18px
+    }
+
+    [_nghost-ng-c1063173828] .empty_message__info[_ngcontent-ng-c1063173828] {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 400;
+      margin-bottom: 48px
+    }
+
+    [_nghost-ng-c1063173828] .subname[_ngcontent-ng-c1063173828] {
+      color: #777
+    }
+
+    [_nghost-ng-c1063173828] .preserve-spaces[_ngcontent-ng-c1063173828] {
+      white-space: pre-wrap
+    }
+
+    [_nghost-ng-c1063173828] .sort-icon-wrapper[_ngcontent-ng-c1063173828] {
+      display: inline-flex;
+      align-items: center
+    }
+
+    [_nghost-ng-c1063173828] .name-col[_ngcontent-ng-c1063173828] {
+      min-width: 300px
+    }
+
+    [_nghost-ng-c1063173828] .date-col[_ngcontent-ng-c1063173828] {
+      width: 125px;
+      min-width: 125px;
+      max-width: 125px
+    }
+
+    [_nghost-ng-c1063173828] .count-col[_ngcontent-ng-c1063173828] {
+      width: 103px;
+      min-width: 103px;
+      max-width: 103px
+    }
+
+    [_nghost-ng-c1063173828] .employees-col[_ngcontent-ng-c1063173828] {
+      width: 145px;
+      min-width: 145px;
+      max-width: 145px
+    }
+
+    [_nghost-ng-c1063173828] .state-col[_ngcontent-ng-c1063173828] {
+      min-width: 170px
+    }
+
+    [_nghost-ng-c1063173828] .results-col[_ngcontent-ng-c1063173828] {
+      min-width: 111px
+    }
+
+    [_nghost-ng-c1063173828] .warnings-col[_ngcontent-ng-c1063173828] {
+      min-width: 160px
+    }
+  </style>
+  <style>
+    .p-breadcrumb {
+      overflow-x: auto
+    }
+
+    .p-breadcrumb .p-breadcrumb-list {
+      margin: 0;
+      padding: 0;
+      list-style-type: none;
+      display: flex;
+      align-items: center;
+      flex-wrap: nowrap
+    }
+
+    .p-breadcrumb .p-menuitem-text {
+      line-height: 1
+    }
+
+    .p-breadcrumb .p-menuitem-link {
+      text-decoration: none;
+      display: flex;
+      align-items: center
+    }
+
+    .p-breadcrumb .p-menuitem-separator {
+      display: flex;
+      align-items: center
+    }
+
+    .p-breadcrumb::-webkit-scrollbar {
+      display: none
+    }
+  </style>
+  <style>
+    [_nghost-ng-c3938408385] {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 40px;
+      gap: 4px
+    }
+
+    [_nghost-ng-c3938408385] .p-sidebar {
+      width: 600px !important
+    }
+
+    [_nghost-ng-c3938408385] .p-message {
+      margin: 0
+    }
+
+    [_nghost-ng-c3938408385] .async-progress-message {
+      max-width: 400px
+    }
+
+    [_nghost-ng-c3938408385] .async-progress-message .p-message .p-message-wrapper {
+      padding: 10px 15px
+    }
+
+    [_nghost-ng-c3938408385] .async-progress-message .p-message .p-message-wrapper .notification {
+      margin: 0 0 0 10px
+    }
+  </style>
+  <style>
+    .modeus-spinner {
+      display: inline-flex;
+      width: 100px;
+      height: 100px
+    }
+
+    .modeus-spinner-group {
+      transform-origin: center center;
+      animation: modeus-spinner-rotate 2s linear infinite
+    }
+
+    .modeus-spinner-group-reverse {
+      animation: modeus-spinner-rotate-reverse 2s linear infinite
+    }
+
+    .modeus-spinner-circle {
+      stroke-linecap: round;
+      animation: modeus-spinner-dash 1.5s ease-in-out infinite
+    }
+
+    .modeus-spinner-circle-reverse {
+      animation: modeus-spinner-dash-reverse 1.5s ease-in-out infinite
+    }
+
+    @keyframes modeus-spinner-rotate {
+      to {
+        transform: rotate(360deg)
+      }
+    }
+
+    @keyframes modeus-spinner-rotate-reverse {
+      to {
+        transform: rotate(-360deg)
+      }
+    }
+
+    @keyframes modeus-spinner-dash {
+      0% {
+        stroke-dasharray: 1 300;
+        stroke-dashoffset: 0
+      }
+
+      47.5% {
+        stroke-dasharray: 178 300;
+        stroke-dashoffset: -70
+      }
+
+      95%,
+      to {
+        stroke-dasharray: 178 300;
+        stroke-dashoffset: -251
+      }
+    }
+
+    @keyframes modeus-spinner-dash-reverse {
+      0% {
+        stroke-dasharray: 178 300;
+        stroke-dashoffset: -251
+      }
+
+      47.5% {
+        stroke-dasharray: 178 300;
+        stroke-dashoffset: -70
+      }
+
+      95%,
+      to {
+        stroke-dasharray: 1 300;
+        stroke-dashoffset: 0
+      }
+    }
+  </style>
+  <style>
+    .p-sidebar {
+      position: fixed;
+      transition: transform .3s;
+      display: flex;
+      flex-direction: column
+    }
+
+    .p-sidebar-content {
+      position: relative;
+      overflow-y: auto;
+      flex-grow: 1
+    }
+
+    .p-sidebar-header {
+      display: flex;
+      align-items: center
+    }
+
+    .p-sidebar-footer {
+      margin-top: auto
+    }
+
+    .p-sidebar-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-left: auto
+    }
+
+    .p-sidebar-left {
+      top: 0;
+      left: 0;
+      width: 20rem;
+      height: 100%
+    }
+
+    .p-sidebar-right {
+      top: 0;
+      right: 0;
+      width: 20rem;
+      height: 100%
+    }
+
+    .p-sidebar-top {
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 10rem
+    }
+
+    .p-sidebar-bottom {
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 10rem
+    }
+
+    .p-sidebar-full {
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      transition: none
+    }
+
+    .p-sidebar-left.p-sidebar-sm,
+    .p-sidebar-right.p-sidebar-sm {
+      width: 20rem
+    }
+
+    .p-sidebar-left.p-sidebar-md,
+    .p-sidebar-right.p-sidebar-md {
+      width: 40rem
+    }
+
+    .p-sidebar-left.p-sidebar-lg,
+    .p-sidebar-right.p-sidebar-lg {
+      width: 60rem
+    }
+
+    .p-sidebar-top.p-sidebar-sm,
+    .p-sidebar-bottom.p-sidebar-sm {
+      height: 10rem
+    }
+
+    .p-sidebar-top.p-sidebar-md,
+    .p-sidebar-bottom.p-sidebar-md {
+      height: 20rem
+    }
+
+    .p-sidebar-top.p-sidebar-lg,
+    .p-sidebar-bottom.p-sidebar-lg {
+      height: 30rem
+    }
+
+    @media screen and (max-width: 64em) {
+
+      .p-sidebar-left.p-sidebar-lg,
+      .p-sidebar-left.p-sidebar-md,
+      .p-sidebar-right.p-sidebar-lg,
+      .p-sidebar-right.p-sidebar-md {
+        width: 20rem
+      }
+    }
+  </style>
+  <style>
+    [_nghost-ng-c1213801450] .warnings[_ngcontent-ng-c1213801450] {
+      margin: 16px
+    }
+
+    [_nghost-ng-c1213801450] .title[_ngcontent-ng-c1213801450] {
+      margin-bottom: 8px;
+      font-weight: 700;
+      font-size: 14px
+    }
+
+    [_nghost-ng-c1213801450] .title_critical[_ngcontent-ng-c1213801450] {
+      color: #eb7885
+    }
+
+    [_nghost-ng-c1213801450] .message[_ngcontent-ng-c1213801450] {
+      margin-bottom: 4px;
+      font-size: 14px
+    }
+  </style>
+  <style>
+    [_nghost-ng-c3242891451] {
+      display: block;
+      padding: 20px;
+      width: 100%;
+      height: 100%;
+      overflow: auto
+    }
+
+    [_nghost-ng-c3242891451] header[_ngcontent-ng-c3242891451] {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px
+    }
+
+    [_nghost-ng-c3242891451] header[_ngcontent-ng-c3242891451] h1[_ngcontent-ng-c3242891451],
+    [_nghost-ng-c3242891451] header[_ngcontent-ng-c3242891451] h2[_ngcontent-ng-c3242891451] {
+      font-size: 24px;
+      font-weight: 400;
+      margin: 0
+    }
+
+    [_nghost-ng-c3242891451] p-breadcrumb[_ngcontent-ng-c3242891451] {
+      display: block;
+      margin-bottom: 8px
+    }
+
+    [_nghost-ng-c3242891451] {
+      display: flex;
+      flex-direction: column
+    }
+
+    [_nghost-ng-c3242891451] header[_ngcontent-ng-c3242891451] h2[_ngcontent-ng-c3242891451] {
+      display: flex;
+      align-items: center
+    }
+
+    [_nghost-ng-c3242891451] .actions[_ngcontent-ng-c3242891451] {
+      display: flex;
+      justify-content: flex-end;
+      align-items: flex-end
+    }
+
+    [_nghost-ng-c3242891451] .filters[_ngcontent-ng-c3242891451] {
+      margin-top: 20px
+    }
+
+    [_nghost-ng-c3242891451] .course-unit-realization__subheader[_ngcontent-ng-c3242891451] {
+      display: flex;
+      justify-content: space-between
+    }
+
+    [_nghost-ng-c3242891451] .course-unit-realization__info[_ngcontent-ng-c3242891451] {
+      display: flex
+    }
+
+    [_nghost-ng-c3242891451] .course-unit-realization__block[_ngcontent-ng-c3242891451] {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      margin-right: 64px;
+      height: 100%
+    }
+
+    [_nghost-ng-c3242891451] .course-unit-realization__label[_ngcontent-ng-c3242891451] {
+      font-size: 14px;
+      color: #7c909b;
+      margin-bottom: 12px
+    }
+
+    [_nghost-ng-c3242891451] .course-unit-realization__value[_ngcontent-ng-c3242891451] {
+      font-size: 14px
+    }
+
+    .router-wrapper[_ngcontent-ng-c3242891451] {
+      margin-top: 8px;
+      flex-grow: 1;
+      overflow: auto
+    }
+
+    .info-wrapper[_ngcontent-ng-c3242891451] {
+      display: flex;
+      align-items: center
+    }
+
+    .left-part[_ngcontent-ng-c3242891451] {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start
+    }
+
+    .right-part[_ngcontent-ng-c3242891451] {
+      margin-left: auto;
+      display: flex;
+      align-items: flex-end;
+      flex-direction: column
+    }
+  </style>
+  <style>
+    .info[_ngcontent-ng-c2669280920] {
+      font-size: 14px;
+      margin-bottom: 8px
+    }
+
+    .gray[_ngcontent-ng-c2669280920] {
+      color: #7c909b
+    }
+
+    .line[_ngcontent-ng-c2669280920] {
+      margin-bottom: 4px
+    }
+  </style>
+  <style>
+    .gray[_ngcontent-ng-c626368855] {
+      color: #7c909b;
+      font-size: 14px;
+      text-align: right
+    }
+  </style>
+  <style>
+    .p-tabmenu-nav-container {
+      position: relative
+    }
+
+    .p-tabmenu-scrollable .p-tabmenu-nav-container {
+      overflow: hidden
+    }
+
+    .p-tabmenu-nav-content {
+      overflow-x: auto;
+      overflow-y: hidden;
+      scroll-behavior: smooth;
+      scrollbar-width: none;
+      overscroll-behavior: contain auto
+    }
+
+    .p-tabmenu-nav-btn {
+      position: absolute;
+      top: 0;
+      z-index: 2;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center
+    }
+
+    .p-tabmenu-nav-prev {
+      left: 0
+    }
+
+    .p-tabmenu-nav-next {
+      right: 0
+    }
+
+    .p-tabview-nav-content::-webkit-scrollbar {
+      display: none
+    }
+
+    .p-tabmenu-nav {
+      display: flex;
+      margin: 0;
+      padding: 0;
+      list-style-type: none;
+      flex-wrap: nowrap
+    }
+
+    .p-tabmenu-nav a {
+      cursor: pointer;
+      -webkit-user-select: none;
+      user-select: none;
+      display: flex;
+      align-items: center;
+      position: relative;
+      text-decoration: none;
+      overflow: hidden
+    }
+
+    .p-tabmenu-nav a:focus {
+      z-index: 1
+    }
+
+    .p-tabmenu-nav .p-menuitem-text {
+      line-height: 1;
+      white-space: nowrap
+    }
+
+    .p-tabmenu-ink-bar {
+      display: none;
+      z-index: 1
+    }
+
+    .p-tabmenu-nav-content::-webkit-scrollbar {
+      display: none
+    }
+
+    .p-tabmenuitem:not(.p-hidden) {
+      display: flex
+    }
+  </style>
+  <style>
+    [_nghost-ng-c532471352] .wrapper[_ngcontent-ng-c532471352] {
+      display: flex;
+      width: 100%
+    }
+
+    [_nghost-ng-c532471352] .button[_ngcontent-ng-c532471352] {
+      margin-left: auto;
+      display: flex;
+      height: -moz-fit-content;
+      height: fit-content
+    }
+  </style>
+  <style>
+    [_nghost-ng-c2000870782] .wrapper[_ngcontent-ng-c2000870782] {
+      display: grid;
+      grid-row-gap: 8px
+    }
+
+    [_nghost-ng-c2000870782] .row[_ngcontent-ng-c2000870782] {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      font-size: 14px;
+      color: #212529;
+      align-items: center;
+      height: 38px
+    }
+
+    [_nghost-ng-c2000870782] .row[_ngcontent-ng-c2000870782] div[_ngcontent-ng-c2000870782]:first-child {
+      font-family: Roboto-Medium, sans-serif
+    }
+
+    [_nghost-ng-c2000870782] .value[_ngcontent-ng-c2000870782] {
+      transform: translate(9px, -2px)
+    }
+  </style>
+  <style>
+    .container[_ngcontent-ng-c3913078527] {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      row-gap: 8px;
+      position: relative
+    }
+
+    .table-block[_ngcontent-ng-c3913078527] {
+      display: flex;
+      flex-direction: column;
+      row-gap: 8px
+    }
+
+    .table-title[_ngcontent-ng-c3913078527] {
+      margin: 0;
+      font-weight: 400
+    }
+
+    .action[_ngcontent-ng-c3913078527] {
+      display: flex;
+      justify-content: flex-end;
+      height: 34px;
+      flex-shrink: 0
+    }
+
+    .content[_ngcontent-ng-c3913078527] {
+      display: flex;
+      flex-direction: column;
+      row-gap: 24px;
+      overflow: auto
+    }
+
+    .edit-actions[_ngcontent-ng-c3913078527] {
+      display: flex;
+      column-gap: 20px
+    }
+  </style>
+  <style>
+    [_nghost-ng-c327263090] .cell[_ngcontent-ng-c327263090] {
+      height: 45px
+    }
+
+    [_nghost-ng-c327263090] .cell[_ngcontent-ng-c327263090] modeus-form-item[_ngcontent-ng-c327263090] {
+      height: 100%
+    }
+
+    [_nghost-ng-c327263090] .cell-header[_ngcontent-ng-c327263090] {
+      height: 40px;
+      padding: 4px 8px;
+      text-align: center
+    }
+
+    [_nghost-ng-c327263090] .cell-view[_ngcontent-ng-c327263090] {
+      padding: 4px;
+      text-align: center
+    }
+
+    [_nghost-ng-c327263090] .cell-edit[_ngcontent-ng-c327263090] {
+      padding: 0;
+      vertical-align: top
+    }
+
+    [_nghost-ng-c327263090] .cell-content[_ngcontent-ng-c327263090] .select-detail {
+      font-size: 12px
+    }
+
+    [_nghost-ng-c327263090] .cell-content[_ngcontent-ng-c327263090] .select-wrapper {
+      padding: 4px 0 4px 4px
+    }
+
+    [_nghost-ng-c327263090] .cell-content[_ngcontent-ng-c327263090] app-multi-apply-select {
+      width: 100%;
+      height: 100%;
+      min-width: 0;
+      overflow: hidden
+    }
+
+    [_nghost-ng-c327263090] .cell-content[_ngcontent-ng-c327263090] app-multi-apply-select .custom.p-multiselect {
+      height: 100%
+    }
+
+    [_nghost-ng-c327263090] .cell-actions[_ngcontent-ng-c327263090] {
+      width: 100px;
+      vertical-align: middle
+    }
+
+    [_nghost-ng-c327263090] .cell-actions[_ngcontent-ng-c327263090] .actions[_ngcontent-ng-c327263090] {
+      display: flex;
+      justify-content: center
+    }
+
+    [_nghost-ng-c327263090] .cell-employee[_ngcontent-ng-c327263090] .cell-content[_ngcontent-ng-c327263090] {
+      text-align: left
+    }
+
+    [_nghost-ng-c327263090] .cell-lesson-realizations[_ngcontent-ng-c327263090],
+    [_nghost-ng-c327263090] .cell-training-teams[_ngcontent-ng-c327263090] {
+      width: 300px;
+      max-width: 300px
+    }
+
+    [_nghost-ng-c327263090] .cell-lesson-realizations[_ngcontent-ng-c327263090] .cell-content[_ngcontent-ng-c327263090],
+    [_nghost-ng-c327263090] .cell-training-teams[_ngcontent-ng-c327263090] .cell-content[_ngcontent-ng-c327263090] {
+      width: 300px;
+      max-width: 300px;
+      overflow: hidden
+    }
+
+    [_nghost-ng-c327263090] .cell-medium[_ngcontent-ng-c327263090] {
+      width: 25%
+    }
+
+    [_nghost-ng-c327263090] .cell-medium-edit[_ngcontent-ng-c327263090] {
+      width: 20%
+    }
+
+    [_nghost-ng-c327263090] .preserve-spaces[_ngcontent-ng-c327263090] {
+      white-space: pre-wrap
+    }
+
+    [_nghost-ng-c327263090] .text-center[_ngcontent-ng-c327263090] {
+      text-align: center
+    }
+
+    [_nghost-ng-c327263090] .text-left[_ngcontent-ng-c327263090] {
+      text-align: left
+    }
+
+    [_nghost-ng-c327263090] .base-height[_ngcontent-ng-c327263090] {
+      height: 100%
+    }
+  </style>
+  <style>
+    [_nghost-ng-c1910115305] .cell[_ngcontent-ng-c1910115305] {
+      height: 45px
+    }
+
+    [_nghost-ng-c1910115305] .cell[_ngcontent-ng-c1910115305] modeus-form-item[_ngcontent-ng-c1910115305] {
+      height: 100%
+    }
+
+    [_nghost-ng-c1910115305] .cell-header[_ngcontent-ng-c1910115305] {
+      height: 40px;
+      padding: 4px 8px;
+      text-align: center
+    }
+
+    [_nghost-ng-c1910115305] .cell-view[_ngcontent-ng-c1910115305] {
+      padding: 4px;
+      text-align: center
+    }
+
+    [_nghost-ng-c1910115305] .cell-edit[_ngcontent-ng-c1910115305] {
+      padding: 0;
+      vertical-align: top
+    }
+
+    [_nghost-ng-c1910115305] .cell-content[_ngcontent-ng-c1910115305] .select-detail {
+      font-size: 12px
+    }
+
+    [_nghost-ng-c1910115305] .cell-content[_ngcontent-ng-c1910115305] .select-wrapper {
+      padding: 4px 0 4px 4px
+    }
+
+    [_nghost-ng-c1910115305] .cell-content[_ngcontent-ng-c1910115305] app-multi-apply-select {
+      width: 100%;
+      height: 100%;
+      min-width: 0;
+      overflow: hidden
+    }
+
+    [_nghost-ng-c1910115305] .cell-content[_ngcontent-ng-c1910115305] app-multi-apply-select .custom.p-multiselect {
+      height: 100%
+    }
+
+    [_nghost-ng-c1910115305] .cell-actions[_ngcontent-ng-c1910115305] {
+      width: 100px;
+      vertical-align: middle
+    }
+
+    [_nghost-ng-c1910115305] .cell-actions[_ngcontent-ng-c1910115305] .actions[_ngcontent-ng-c1910115305] {
+      display: flex;
+      justify-content: center
+    }
+
+    [_nghost-ng-c1910115305] .cell-employee[_ngcontent-ng-c1910115305] .cell-content[_ngcontent-ng-c1910115305] {
+      text-align: left
+    }
+
+    [_nghost-ng-c1910115305] .cell-lesson-realizations[_ngcontent-ng-c1910115305],
+    [_nghost-ng-c1910115305] .cell-training-teams[_ngcontent-ng-c1910115305] {
+      width: 300px;
+      max-width: 300px
+    }
+
+    [_nghost-ng-c1910115305] .cell-lesson-realizations[_ngcontent-ng-c1910115305] .cell-content[_ngcontent-ng-c1910115305],
+    [_nghost-ng-c1910115305] .cell-training-teams[_ngcontent-ng-c1910115305] .cell-content[_ngcontent-ng-c1910115305] {
+      width: 300px;
+      max-width: 300px;
+      overflow: hidden
+    }
+
+    [_nghost-ng-c1910115305] .cell-medium[_ngcontent-ng-c1910115305] {
+      width: 25%
+    }
+
+    [_nghost-ng-c1910115305] .cell-medium-edit[_ngcontent-ng-c1910115305] {
+      width: 20%
+    }
+
+    [_nghost-ng-c1910115305] .preserve-spaces[_ngcontent-ng-c1910115305] {
+      white-space: pre-wrap
+    }
+
+    [_nghost-ng-c1910115305] .text-center[_ngcontent-ng-c1910115305] {
+      text-align: center
+    }
+
+    [_nghost-ng-c1910115305] .text-left[_ngcontent-ng-c1910115305] {
+      text-align: left
+    }
+
+    [_nghost-ng-c1910115305] .base-height[_ngcontent-ng-c1910115305] {
+      height: 100%
+    }
+  </style>
+  <style>
+    [_nghost-ng-c1869364510] .cell[_ngcontent-ng-c1869364510] {
+      height: 45px
+    }
+
+    [_nghost-ng-c1869364510] .cell[_ngcontent-ng-c1869364510] modeus-form-item[_ngcontent-ng-c1869364510] {
+      height: 100%
+    }
+
+    [_nghost-ng-c1869364510] .cell-header[_ngcontent-ng-c1869364510] {
+      height: 40px;
+      padding: 4px 8px;
+      text-align: center
+    }
+
+    [_nghost-ng-c1869364510] .cell-view[_ngcontent-ng-c1869364510] {
+      padding: 4px;
+      text-align: center
+    }
+
+    [_nghost-ng-c1869364510] .cell-edit[_ngcontent-ng-c1869364510] {
+      padding: 0;
+      vertical-align: top
+    }
+
+    [_nghost-ng-c1869364510] .cell-content[_ngcontent-ng-c1869364510] .select-detail {
+      font-size: 12px
+    }
+
+    [_nghost-ng-c1869364510] .cell-content[_ngcontent-ng-c1869364510] .select-wrapper {
+      padding: 4px 0 4px 4px
+    }
+
+    [_nghost-ng-c1869364510] .cell-content[_ngcontent-ng-c1869364510] app-multi-apply-select {
+      width: 100%;
+      height: 100%;
+      min-width: 0;
+      overflow: hidden
+    }
+
+    [_nghost-ng-c1869364510] .cell-content[_ngcontent-ng-c1869364510] app-multi-apply-select .custom.p-multiselect {
+      height: 100%
+    }
+
+    [_nghost-ng-c1869364510] .cell-actions[_ngcontent-ng-c1869364510] {
+      width: 100px;
+      vertical-align: middle
+    }
+
+    [_nghost-ng-c1869364510] .cell-actions[_ngcontent-ng-c1869364510] .actions[_ngcontent-ng-c1869364510] {
+      display: flex;
+      justify-content: center
+    }
+
+    [_nghost-ng-c1869364510] .cell-employee[_ngcontent-ng-c1869364510] .cell-content[_ngcontent-ng-c1869364510] {
+      text-align: left
+    }
+
+    [_nghost-ng-c1869364510] .cell-lesson-realizations[_ngcontent-ng-c1869364510],
+    [_nghost-ng-c1869364510] .cell-training-teams[_ngcontent-ng-c1869364510] {
+      width: 300px;
+      max-width: 300px
+    }
+
+    [_nghost-ng-c1869364510] .cell-lesson-realizations[_ngcontent-ng-c1869364510] .cell-content[_ngcontent-ng-c1869364510],
+    [_nghost-ng-c1869364510] .cell-training-teams[_ngcontent-ng-c1869364510] .cell-content[_ngcontent-ng-c1869364510] {
+      width: 300px;
+      max-width: 300px;
+      overflow: hidden
+    }
+
+    [_nghost-ng-c1869364510] .cell-medium[_ngcontent-ng-c1869364510] {
+      width: 25%
+    }
+
+    [_nghost-ng-c1869364510] .cell-medium-edit[_ngcontent-ng-c1869364510] {
+      width: 20%
+    }
+
+    [_nghost-ng-c1869364510] .preserve-spaces[_ngcontent-ng-c1869364510] {
+      white-space: pre-wrap
+    }
+
+    [_nghost-ng-c1869364510] .text-center[_ngcontent-ng-c1869364510] {
+      text-align: center
+    }
+
+    [_nghost-ng-c1869364510] .text-left[_ngcontent-ng-c1869364510] {
+      text-align: left
+    }
+
+    [_nghost-ng-c1869364510] .base-height[_ngcontent-ng-c1869364510] {
+      height: 100%
+    }
+  </style>
+  <style>
+    [_nghost-ng-c576537983] .cell[_ngcontent-ng-c576537983] {
+      height: 45px
+    }
+
+    [_nghost-ng-c576537983] .cell[_ngcontent-ng-c576537983] modeus-form-item[_ngcontent-ng-c576537983] {
+      height: 100%
+    }
+
+    [_nghost-ng-c576537983] .cell-header[_ngcontent-ng-c576537983] {
+      height: 40px;
+      padding: 4px 8px;
+      text-align: center
+    }
+
+    [_nghost-ng-c576537983] .cell-view[_ngcontent-ng-c576537983] {
+      padding: 4px;
+      text-align: center
+    }
+
+    [_nghost-ng-c576537983] .cell-edit[_ngcontent-ng-c576537983] {
+      padding: 0;
+      vertical-align: top
+    }
+
+    [_nghost-ng-c576537983] .cell-content[_ngcontent-ng-c576537983] .select-detail {
+      font-size: 12px
+    }
+
+    [_nghost-ng-c576537983] .cell-content[_ngcontent-ng-c576537983] .select-wrapper {
+      padding: 4px 0 4px 4px
+    }
+
+    [_nghost-ng-c576537983] .cell-content[_ngcontent-ng-c576537983] app-multi-apply-select {
+      width: 100%;
+      height: 100%;
+      min-width: 0;
+      overflow: hidden
+    }
+
+    [_nghost-ng-c576537983] .cell-content[_ngcontent-ng-c576537983] app-multi-apply-select .custom.p-multiselect {
+      height: 100%
+    }
+
+    [_nghost-ng-c576537983] .cell-actions[_ngcontent-ng-c576537983] {
+      width: 100px;
+      vertical-align: middle
+    }
+
+    [_nghost-ng-c576537983] .cell-actions[_ngcontent-ng-c576537983] .actions[_ngcontent-ng-c576537983] {
+      display: flex;
+      justify-content: center
+    }
+
+    [_nghost-ng-c576537983] .cell-employee[_ngcontent-ng-c576537983] .cell-content[_ngcontent-ng-c576537983] {
+      text-align: left
+    }
+
+    [_nghost-ng-c576537983] .cell-lesson-realizations[_ngcontent-ng-c576537983],
+    [_nghost-ng-c576537983] .cell-training-teams[_ngcontent-ng-c576537983] {
+      width: 300px;
+      max-width: 300px
+    }
+
+    [_nghost-ng-c576537983] .cell-lesson-realizations[_ngcontent-ng-c576537983] .cell-content[_ngcontent-ng-c576537983],
+    [_nghost-ng-c576537983] .cell-training-teams[_ngcontent-ng-c576537983] .cell-content[_ngcontent-ng-c576537983] {
+      width: 300px;
+      max-width: 300px;
+      overflow: hidden
+    }
+
+    [_nghost-ng-c576537983] .cell-medium[_ngcontent-ng-c576537983] {
+      width: 25%
+    }
+
+    [_nghost-ng-c576537983] .cell-medium-edit[_ngcontent-ng-c576537983] {
+      width: 20%
+    }
+
+    [_nghost-ng-c576537983] .preserve-spaces[_ngcontent-ng-c576537983] {
+      white-space: pre-wrap
+    }
+
+    [_nghost-ng-c576537983] .text-center[_ngcontent-ng-c576537983] {
+      text-align: center
+    }
+
+    [_nghost-ng-c576537983] .text-left[_ngcontent-ng-c576537983] {
+      text-align: left
+    }
+
+    [_nghost-ng-c576537983] .base-height[_ngcontent-ng-c576537983] {
+      height: 100%
+    }
+  </style>
+  <style>
+    [_nghost-ng-c4172403450] .cell[_ngcontent-ng-c4172403450] {
+      height: 45px
+    }
+
+    [_nghost-ng-c4172403450] .cell[_ngcontent-ng-c4172403450] modeus-form-item[_ngcontent-ng-c4172403450] {
+      height: 100%
+    }
+
+    [_nghost-ng-c4172403450] .cell-header[_ngcontent-ng-c4172403450] {
+      height: 40px;
+      padding: 4px 8px;
+      text-align: center
+    }
+
+    [_nghost-ng-c4172403450] .cell-view[_ngcontent-ng-c4172403450] {
+      padding: 4px;
+      text-align: center
+    }
+
+    [_nghost-ng-c4172403450] .cell-edit[_ngcontent-ng-c4172403450] {
+      padding: 0;
+      vertical-align: top
+    }
+
+    [_nghost-ng-c4172403450] .cell-content[_ngcontent-ng-c4172403450] .select-detail {
+      font-size: 12px
+    }
+
+    [_nghost-ng-c4172403450] .cell-content[_ngcontent-ng-c4172403450] .select-wrapper {
+      padding: 4px 0 4px 4px
+    }
+
+    [_nghost-ng-c4172403450] .cell-content[_ngcontent-ng-c4172403450] app-multi-apply-select {
+      width: 100%;
+      height: 100%;
+      min-width: 0;
+      overflow: hidden
+    }
+
+    [_nghost-ng-c4172403450] .cell-content[_ngcontent-ng-c4172403450] app-multi-apply-select .custom.p-multiselect {
+      height: 100%
+    }
+
+    [_nghost-ng-c4172403450] .cell-actions[_ngcontent-ng-c4172403450] {
+      width: 100px;
+      vertical-align: middle
+    }
+
+    [_nghost-ng-c4172403450] .cell-actions[_ngcontent-ng-c4172403450] .actions[_ngcontent-ng-c4172403450] {
+      display: flex;
+      justify-content: center
+    }
+
+    [_nghost-ng-c4172403450] .cell-employee[_ngcontent-ng-c4172403450] .cell-content[_ngcontent-ng-c4172403450] {
+      text-align: left
+    }
+
+    [_nghost-ng-c4172403450] .cell-lesson-realizations[_ngcontent-ng-c4172403450],
+    [_nghost-ng-c4172403450] .cell-training-teams[_ngcontent-ng-c4172403450] {
+      width: 300px;
+      max-width: 300px
+    }
+
+    [_nghost-ng-c4172403450] .cell-lesson-realizations[_ngcontent-ng-c4172403450] .cell-content[_ngcontent-ng-c4172403450],
+    [_nghost-ng-c4172403450] .cell-training-teams[_ngcontent-ng-c4172403450] .cell-content[_ngcontent-ng-c4172403450] {
+      width: 300px;
+      max-width: 300px;
+      overflow: hidden
+    }
+
+    [_nghost-ng-c4172403450] .cell-medium[_ngcontent-ng-c4172403450] {
+      width: 25%
+    }
+
+    [_nghost-ng-c4172403450] .cell-medium-edit[_ngcontent-ng-c4172403450] {
+      width: 20%
+    }
+
+    [_nghost-ng-c4172403450] .preserve-spaces[_ngcontent-ng-c4172403450] {
+      white-space: pre-wrap
+    }
+
+    [_nghost-ng-c4172403450] .text-center[_ngcontent-ng-c4172403450] {
+      text-align: center
+    }
+
+    [_nghost-ng-c4172403450] .text-left[_ngcontent-ng-c4172403450] {
+      text-align: left
+    }
+
+    [_nghost-ng-c4172403450] .base-height[_ngcontent-ng-c4172403450] {
+      height: 100%
+    }
+  </style>
+  <style>
+    [_nghost-ng-c239576477] {
+      position: absolute;
+      top: 0;
+      left: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      height: 100%;
+      background-color: #fff9;
+      z-index: 10
+    }
+  </style>
+  <style>
+    .list-item[_ngcontent-ng-c2080558633] {
+      display: flex;
+      flex-direction: column;
+      text-align: left
+    }
+
+    .list-item__name[_ngcontent-ng-c2080558633] {
+      color: #0a0a0a
+    }
+
+    .list-item__info[_ngcontent-ng-c2080558633] {
+      font-size: 12px;
+      color: #858585
+    }
+  </style>
+</head>
+
+<body class="full-screen">
+  <app-root _nghost-ng-c3480586090="" ng-version="16.2.12"><p-toast _ngcontent-ng-c3480586090=""
+      class="p-element ng-tns-c3410864869-0">
+      <div class="ng-tns-c3410864869-0 p-toast p-component p-toast-top-right"><!----></div>
+    </p-toast><ngx-guided-tour _ngcontent-ng-c3480586090="" skiptext="Закрыть" nexttext="Далее" donetext="Завершить"
+      backtext="Назад" class="guided-tour"><!----><!----><!----><!----><!----></ngx-guided-tour><modeus-root
+      _ngcontent-ng-c3480586090="" _nghost-ng-c3372894491="" class="sticky">
+      <div _ngcontent-ng-c3372894491="" class="stand-info-message ng-star-inserted"> Тестовая версия
+      </div><!----><modeus-aside-panel _ngcontent-ng-c3372894491="" _nghost-ng-c4026485831="">
+        <div _ngcontent-ng-c4026485831="" class="ui-g ng-star-inserted" style="height: 100%;">
+          <div _ngcontent-ng-c4026485831="" class="menu" style="top: 30px;"><modeus-identity-panel
+              _ngcontent-ng-c4026485831="" _nghost-ng-c3525282571="">
+              <div _ngcontent-ng-c3525282571="" class="user-card"><p-button _ngcontent-ng-c3525282571=""
+                  icon="fa fa-bars" class="p-element"><button pripple=""
+                    class="p-ripple p-element p-button p-component p-button-icon-only" type="button"
+                    data-pc-name="button" data-pc-section="root"><!----><!----><span data-pc-section="icon"
+                      class="fa fa-bars p-button-icon ng-star-inserted"></span><!----><!----><!----><!----><!----><!----></button></p-button><p-button
+                  _ngcontent-ng-c3525282571="" icon="fa fa-sign-out" class="p-element logout-button"><button pripple=""
+                    class="p-ripple p-element p-button p-component p-button-icon-only" type="button"
+                    data-pc-name="button" data-pc-section="root"><!----><!----><span data-pc-section="icon"
+                      class="fa fa-sign-out p-button-icon ng-star-inserted"></span><!----><!----><!----><!----><!----><!----></button></p-button>
+                <figure _ngcontent-ng-c3525282571="" class="avatar"><i _ngcontent-ng-c3525282571=""
+                    class="fa fa-user"></i></figure>
+                <div _ngcontent-ng-c3525282571="" class="user-name user-full-name user-visible-name">Иван И. Иванов
+                </div>
+                <div _ngcontent-ng-c3525282571="" class="user-name user-short-name">Л.Д.</div>
+              </div>
+            </modeus-identity-panel><modeus-main-menu _ngcontent-ng-c4026485831="" class="ng-star-inserted"><p-panelmenu
+                class="p-element ng-tns-c2430882948-3 ng-star-inserted">
+                <div class="ng-tns-c2430882948-3 p-panelmenu p-component">
+                  <div class="p-panelmenu-panel ng-tns-c2430882948-3 ng-star-inserted" data-pc-section="panel">
+                    <div role="button" class="p-element ng-tns-c2430882948-3 p-component p-panelmenu-header"
+                      id="pn_id_3_0_header" tabindex="0" aria-expanded="false" aria-label="МУП"
+                      aria-controls="pn_id_3_0_content" data-p-highlight="false" data-pc-section="header">
+                      <div class="p-panelmenu-header-content ng-tns-c2430882948-3"><a
+                          class="p-panelmenu-header-action ng-tns-c2430882948-3 ng-star-inserted" target="_self"
+                          tabindex="-1" title="МУП" data-pc-section="headeraction"><!---->
+                          <chevronrighticon class="p-element p-icon-wrapper ng-tns-c2430882948-3 ng-star-inserted"><svg
+                              width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"
+                              class="p-icon p-submenu-icon" aria-hidden="true">
+                              <path
+                                d="M4.38708 13C4.28408 13.0005 4.18203 12.9804 4.08691 12.9409C3.99178 12.9014 3.9055 12.8433 3.83313 12.7701C3.68634 12.6231 3.60388 12.4238 3.60388 12.2161C3.60388 12.0084 3.68634 11.8091 3.83313 11.6622L8.50507 6.99022L3.83313 2.31827C3.69467 2.16968 3.61928 1.97313 3.62287 1.77005C3.62645 1.56698 3.70872 1.37322 3.85234 1.22959C3.99596 1.08597 4.18972 1.00371 4.3928 1.00012C4.59588 0.996539 4.79242 1.07192 4.94102 1.21039L10.1669 6.43628C10.3137 6.58325 10.3962 6.78249 10.3962 6.99022C10.3962 7.19795 10.3137 7.39718 10.1669 7.54416L4.94102 12.7701C4.86865 12.8433 4.78237 12.9014 4.68724 12.9409C4.59212 12.9804 4.49007 13.0005 4.38708 13Z"
+                                fill="currentColor"></path>
+                            </svg></chevronrighticon><!----><!----><!----><!----><!----><!----><span
+                            class="p-menuitem-icon ng-tns-c2430882948-3 fa fa-mup_ks ng-star-inserted"></span><!----><span
+                            class="p-menuitem-text ng-tns-c2430882948-3 ng-star-inserted">МУП</span><!----><!----><!---->
+                        </a><!----><!----></div>
+                    </div><!---->
+                    <div role="region"
+                      class="p-toggleable-content ng-trigger ng-trigger-rootItem ng-tns-c2430882948-3 ng-star-inserted"
+                      id="pn_id_3_0_content" aria-labelledby="pn_id_3_0_header" data-pc-section="toggleablecontent"
+                      style="height: 0px;">
+                      <div class="p-panelmenu-content ng-tns-c2430882948-3" data-pc-section="menucontent">
+                        <p-panelmenulist class="p-element ng-tns-c2430882948-3"><p-panelmenusub
+                            class="p-element ng-tns-c3117304647-4 ng-star-inserted" id="pn_id_3_0_list" style="">
+                            <ul role="tree" class="ng-tns-c3117304647-4 p-submenu-list p-panelmenu-root-list"
+                              tabindex="-1" data-pc-section="menu" aria-hidden="true"><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-4 ng-star-inserted"
+                                id="pn_id_3_0_0" aria-label="Мои МУП" aria-level="1" aria-setsize="5" aria-posinset="1">
+                                <div class="p-menuitem-content ng-tns-c3117304647-4"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-4 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/courses/my" data-pc-section="action"
+                                    tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-4 fa fa-cog ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-4 ng-star-inserted">Мои
+                                      МУП</span><!----><!----><!----></a><!----><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-4 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-4 ng-star-inserted"
+                                id="pn_id_3_0_1" aria-label="На согласовании" aria-level="1" aria-setsize="5"
+                                aria-posinset="2">
+                                <div class="p-menuitem-content ng-tns-c3117304647-4"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-4 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/courses/agreement" data-pc-section="action"
+                                    tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-4 fa fa-file-text-o ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-4 ng-star-inserted">На
+                                      согласовании</span><!----><!----><!----></a><!----><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-4 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-4 ng-star-inserted"
+                                id="pn_id_3_0_2" aria-label="Каталог МУП" aria-level="1" aria-setsize="5"
+                                aria-posinset="3">
+                                <div class="p-menuitem-content ng-tns-c3117304647-4"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-4 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/courses/catalog" data-pc-section="action"
+                                    tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-4 fa fa-folder-open ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-4 ng-star-inserted">Каталог
+                                      МУП</span><!----><!----><!----></a><!----><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-4 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-4 ng-star-inserted"
+                                id="pn_id_3_0_3" aria-label="Архив МУП" aria-level="1" aria-setsize="5"
+                                aria-posinset="4">
+                                <div class="p-menuitem-content ng-tns-c3117304647-4"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-4 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/courses/archive" data-pc-section="action"
+                                    tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-4 fa fa-archive ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-4 ng-star-inserted">Архив
+                                      МУП</span><!----><!----><!----></a><!----><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-4 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-4 ng-star-inserted"
+                                id="pn_id_3_0_4" aria-label="Настройки МУП" aria-level="1" aria-setsize="5"
+                                aria-posinset="5">
+                                <div class="p-menuitem-content ng-tns-c3117304647-4"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-4 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/course-catalog/settings" data-pc-section="action"
+                                    tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-4 fa fa-cog ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-4 ng-star-inserted">Настройки
+                                      МУП</span><!----><!----><!----></a><!----><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-4 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                            </ul>
+                          </p-panelmenusub></p-panelmenulist>
+                      </div>
+                    </div><!---->
+                  </div><!----><!---->
+                  <div class="p-panelmenu-panel ng-tns-c2430882948-3 ng-star-inserted" data-pc-section="panel">
+                    <div role="button" class="p-element ng-tns-c2430882948-3 p-component p-panelmenu-header"
+                      id="pn_id_3_1_header" tabindex="0" aria-expanded="false" aria-label="Образовательные пространства"
+                      aria-controls="pn_id_3_1_content" data-p-highlight="false" data-pc-section="header">
+                      <div class="p-panelmenu-header-content ng-tns-c2430882948-3"><a
+                          class="p-panelmenu-header-action ng-tns-c2430882948-3 ng-star-inserted" target="_self"
+                          href="https://utmn-test.modeus.org/academic-space/my" tabindex="-1"
+                          title="Образовательные пространства" data-pc-section="headeraction"><!----><span
+                            class="p-menuitem-icon ng-tns-c2430882948-3 fa fa-op ng-star-inserted"></span><!----><span
+                            class="p-menuitem-text ng-tns-c2430882948-3 ng-star-inserted">Образовательные
+                            пространства</span><!----><!----><!----></a><!----><!----></div>
+                    </div><!----><!---->
+                  </div><!----><!---->
+                  <div class="p-panelmenu-panel ng-tns-c2430882948-3 ng-star-inserted" data-pc-section="panel">
+                    <div role="button" class="p-element ng-tns-c2430882948-3 p-component p-panelmenu-header"
+                      id="pn_id_3_2_header" tabindex="0" aria-expanded="false" aria-label="ОП для студента"
+                      aria-controls="pn_id_3_2_content" data-p-highlight="false" data-pc-section="header">
+                      <div class="p-panelmenu-header-content ng-tns-c2430882948-3"><a
+                          class="p-panelmenu-header-action ng-tns-c2430882948-3 ng-star-inserted" target="_self"
+                          href="https://utmn-test.modeus.org/learning-path-designer/designer" tabindex="-1"
+                          title="ОП для студента" data-pc-section="headeraction"><!----><span
+                            class="p-menuitem-icon ng-tns-c2430882948-3 fa fa-street-view ng-star-inserted"></span><!----><span
+                            class="p-menuitem-text ng-tns-c2430882948-3 ng-star-inserted">ОП для
+                            студента</span><!----><!----><!----></a><!----><!----></div>
+                    </div><!----><!---->
+                  </div><!----><!---->
+                  <div class="p-panelmenu-panel ng-tns-c2430882948-3 ng-star-inserted" data-pc-section="panel">
+                    <div role="button" class="p-element ng-tns-c2430882948-3 p-component p-panelmenu-header"
+                      id="pn_id_3_3_header" tabindex="0" aria-expanded="false" aria-label="Стоимость модулей"
+                      aria-controls="pn_id_3_3_content" data-p-highlight="false" data-pc-section="header">
+                      <div class="p-panelmenu-header-content ng-tns-c2430882948-3"><a
+                          class="p-panelmenu-header-action ng-tns-c2430882948-3 ng-star-inserted" target="_self"
+                          href="https://utmn-test.modeus.org/curriculum-cost" tabindex="-1" title="Стоимость модулей"
+                          data-pc-section="headeraction"><!----><span
+                            class="p-menuitem-icon ng-tns-c2430882948-3 fa fa-rub ng-star-inserted"></span><!----><span
+                            class="p-menuitem-text ng-tns-c2430882948-3 ng-star-inserted">Стоимость
+                            модулей</span><!----><!----><!----></a><!----><!----></div>
+                    </div><!----><!---->
+                  </div><!----><!---->
+                  <div class="p-panelmenu-panel ng-tns-c2430882948-3 ng-star-inserted" data-pc-section="panel">
+                    <div role="button" class="p-element ng-tns-c2430882948-3 p-component p-panelmenu-header"
+                      id="pn_id_3_4_header" tabindex="0" aria-expanded="false" aria-label="Учебные планы"
+                      aria-controls="pn_id_3_4_content" data-p-highlight="false" data-pc-section="header">
+                      <div class="p-panelmenu-header-content ng-tns-c2430882948-3"><a
+                          class="p-panelmenu-header-action ng-tns-c2430882948-3 ng-star-inserted" target="_self"
+                          tabindex="-1" title="Учебные планы" data-pc-section="headeraction"><!---->
+                          <chevronrighticon class="p-element p-icon-wrapper ng-tns-c2430882948-3 ng-star-inserted"><svg
+                              width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"
+                              class="p-icon p-submenu-icon" aria-hidden="true">
+                              <path
+                                d="M4.38708 13C4.28408 13.0005 4.18203 12.9804 4.08691 12.9409C3.99178 12.9014 3.9055 12.8433 3.83313 12.7701C3.68634 12.6231 3.60388 12.4238 3.60388 12.2161C3.60388 12.0084 3.68634 11.8091 3.83313 11.6622L8.50507 6.99022L3.83313 2.31827C3.69467 2.16968 3.61928 1.97313 3.62287 1.77005C3.62645 1.56698 3.70872 1.37322 3.85234 1.22959C3.99596 1.08597 4.18972 1.00371 4.3928 1.00012C4.59588 0.996539 4.79242 1.07192 4.94102 1.21039L10.1669 6.43628C10.3137 6.58325 10.3962 6.78249 10.3962 6.99022C10.3962 7.19795 10.3137 7.39718 10.1669 7.54416L4.94102 12.7701C4.86865 12.8433 4.78237 12.9014 4.68724 12.9409C4.59212 12.9804 4.49007 13.0005 4.38708 13Z"
+                                fill="currentColor"></path>
+                            </svg></chevronrighticon><!----><!----><!----><!----><!----><!----><span
+                            class="p-menuitem-icon ng-tns-c2430882948-3 fa fa-legal ng-star-inserted"></span><!----><span
+                            class="p-menuitem-text ng-tns-c2430882948-3 ng-star-inserted">Учебные
+                            планы</span><!----><!----><!---->
+                        </a><!----><!----></div>
+                    </div><!---->
+                    <div role="region"
+                      class="p-toggleable-content ng-trigger ng-trigger-rootItem ng-tns-c2430882948-3 ng-star-inserted"
+                      id="pn_id_3_4_content" aria-labelledby="pn_id_3_4_header" data-pc-section="toggleablecontent"
+                      style="height: 0px;">
+                      <div class="p-panelmenu-content ng-tns-c2430882948-3" data-pc-section="menucontent">
+                        <p-panelmenulist class="p-element ng-tns-c2430882948-3"><p-panelmenusub
+                            class="p-element ng-tns-c3117304647-5 ng-star-inserted" id="pn_id_3_4_list" style="">
+                            <ul role="tree" class="ng-tns-c3117304647-5 p-submenu-list p-panelmenu-root-list"
+                              tabindex="-1" data-pc-section="menu" aria-hidden="true"><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-5 ng-star-inserted"
+                                id="pn_id_3_4_0" aria-label="Все планы" aria-level="1" aria-setsize="2"
+                                aria-posinset="1">
+                                <div class="p-menuitem-content ng-tns-c3117304647-5"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-5 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/teaching-plans" data-pc-section="action"
+                                    tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-5 fa fa-null ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-5 ng-star-inserted">Все
+                                      планы</span><!----><!----><!----></a><!----><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-5 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-5 ng-star-inserted"
+                                id="pn_id_3_4_1" aria-label="Правила наполнения" aria-level="1" aria-setsize="2"
+                                aria-posinset="2">
+                                <div class="p-menuitem-content ng-tns-c3117304647-5"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-5 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/teaching-plans/rules" data-pc-section="action"
+                                    tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-5 fa fa-null ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-5 ng-star-inserted">Правила
+                                      наполнения</span><!----><!----><!----></a><!----><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-5 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                            </ul>
+                          </p-panelmenusub></p-panelmenulist>
+                      </div>
+                    </div><!---->
+                  </div><!----><!---->
+                  <div class="p-panelmenu-panel ng-tns-c2430882948-3 ng-star-inserted" data-pc-section="panel">
+                    <div role="button" class="p-element ng-tns-c2430882948-3 p-component p-panelmenu-header"
+                      id="pn_id_3_5_header" tabindex="0" aria-expanded="false" aria-label="Учебные планы (1С)"
+                      aria-controls="pn_id_3_5_content" data-p-highlight="false" data-pc-section="header">
+                      <div class="p-panelmenu-header-content ng-tns-c2430882948-3"><a
+                          class="p-panelmenu-header-action ng-tns-c2430882948-3 ng-star-inserted" target="_self"
+                          href="https://utmn-test.modeus.org/teaching-plans-1c-proxy/start" tabindex="-1"
+                          title="Учебные планы (1С)" data-pc-section="headeraction"><!----><span
+                            class="p-menuitem-icon ng-tns-c2430882948-3 fa fa-legal ng-star-inserted"></span><!----><span
+                            class="p-menuitem-text ng-tns-c2430882948-3 ng-star-inserted">Учебные планы
+                            (1С)</span><!----><!----><!----></a><!----><!----></div>
+                    </div><!----><!---->
+                  </div><!----><!---->
+                  <div class="p-panelmenu-panel ng-tns-c2430882948-3 ng-star-inserted" data-pc-section="panel">
+                    <div role="button" class="p-element ng-tns-c2430882948-3 p-component p-panelmenu-header p-highlight"
+                      id="pn_id_3_6_header" tabindex="0" aria-expanded="true" aria-label="Планирование периода"
+                      aria-controls="pn_id_3_6_content" data-p-highlight="true" data-pc-section="header">
+                      <div class="p-panelmenu-header-content ng-tns-c2430882948-3"><a
+                          class="p-panelmenu-header-action ng-tns-c2430882948-3 ng-star-inserted" target="_self"
+                          tabindex="-1" title="Планирование периода" data-pc-section="headeraction">
+                          <chevrondownicon class="p-element p-icon-wrapper ng-tns-c2430882948-3 ng-star-inserted"><svg
+                              width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"
+                              class="p-icon p-submenu-icon" aria-hidden="true">
+                              <path
+                                d="M7.01744 10.398C6.91269 10.3985 6.8089 10.378 6.71215 10.3379C6.61541 10.2977 6.52766 10.2386 6.45405 10.1641L1.13907 4.84913C1.03306 4.69404 0.985221 4.5065 1.00399 4.31958C1.02276 4.13266 1.10693 3.95838 1.24166 3.82747C1.37639 3.69655 1.55301 3.61742 1.74039 3.60402C1.92777 3.59062 2.11386 3.64382 2.26584 3.75424L7.01744 8.47394L11.769 3.75424C11.9189 3.65709 12.097 3.61306 12.2748 3.62921C12.4527 3.64535 12.6199 3.72073 12.7498 3.84328C12.8797 3.96582 12.9647 4.12842 12.9912 4.30502C13.0177 4.48162 12.9841 4.662 12.8958 4.81724L7.58083 10.1322C7.50996 10.2125 7.42344 10.2775 7.32656 10.3232C7.22968 10.3689 7.12449 10.3944 7.01744 10.398Z"
+                                fill="currentColor"></path>
+                            </svg></chevrondownicon><!----><!----><!----><!----><!----><!----><!----><span
+                            class="p-menuitem-icon ng-tns-c2430882948-3 fa fa-op ng-star-inserted"></span><!----><span
+                            class="p-menuitem-text ng-tns-c2430882948-3 ng-star-inserted">Планирование
+                            периода</span><!----><!----><!---->
+                        </a><!----><!----></div>
+                    </div><!---->
+                    <div role="region"
+                      class="p-toggleable-content ng-trigger ng-trigger-rootItem ng-tns-c2430882948-3 ng-star-inserted p-panelmenu-expanded"
+                      id="pn_id_3_6_content" aria-labelledby="pn_id_3_6_header" data-pc-section="toggleablecontent"
+                      style="">
+                      <div class="p-panelmenu-content ng-tns-c2430882948-3" data-pc-section="menucontent">
+                        <p-panelmenulist class="p-element ng-tns-c2430882948-3"><p-panelmenusub
+                            class="p-element ng-tns-c3117304647-6 ng-star-inserted" id="pn_id_3_6_list" style="">
+                            <ul role="tree" class="ng-tns-c3117304647-6 p-submenu-list p-panelmenu-root-list"
+                              tabindex="-1" data-pc-section="menu" aria-hidden="false"><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-6 ng-star-inserted"
+                                id="pn_id_3_6_0" aria-label="Частные планы" aria-level="1" aria-setsize="9"
+                                aria-posinset="1">
+                                <div class="p-menuitem-content ng-tns-c3117304647-6"><!----><a
+                                    class="p-menuitem-link ng-tns-c3117304647-6 ng-star-inserted" title="Частные планы"
+                                    data-pc-section="action" tabindex="0"
+                                    href="https://utmn-test.modeus.org/period-planning/partial-plans"
+                                    target="_self"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-6 fa fa-adjust ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-6 ng-star-inserted">Частные
+                                      планы</span><!----><!----><!----></a><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-6 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-6 ng-star-inserted"
+                                id="pn_id_3_6_1" aria-label="Реализации модулей" aria-level="1" aria-setsize="9"
+                                aria-posinset="2">
+                                <div class="p-menuitem-content ng-tns-c3117304647-6"><!----><a
+                                    class="p-menuitem-link ng-tns-c3117304647-6 ng-star-inserted p-menuitem-link-active"
+                                    title="Реализации модулей" data-pc-section="action" tabindex="0"
+                                    href="https://utmn-test.modeus.org/period-planning/course-unit-realizations"
+                                    target="_self"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-6 fa fa-cog ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-6 ng-star-inserted">Реализации
+                                      модулей</span><!----><!----><!----></a><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-6 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-6 ng-star-inserted"
+                                id="pn_id_3_6_2" aria-label="Сводный план" aria-level="1" aria-setsize="9"
+                                aria-posinset="3">
+                                <div class="p-menuitem-content ng-tns-c3117304647-6"><!----><a
+                                    class="p-menuitem-link ng-tns-c3117304647-6 ng-star-inserted" title="Сводный план"
+                                    data-pc-section="action" tabindex="0"
+                                    href="https://utmn-test.modeus.org/period-planning/consolidated-plan"
+                                    target="_self"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-6 fa fa-map-o ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-6 ng-star-inserted">Сводный
+                                      план</span><!----><!----><!----></a><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-6 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-6 ng-star-inserted"
+                                id="pn_id_3_6_3" aria-label="Группы" aria-level="1" aria-setsize="9" aria-posinset="4">
+                                <div class="p-menuitem-content ng-tns-c3117304647-6"><!----><a
+                                    class="p-menuitem-link ng-tns-c3117304647-6 ng-star-inserted" title="Группы"
+                                    data-pc-section="action" tabindex="0"
+                                    href="https://utmn-test.modeus.org/period-planning/groups"
+                                    target="_self"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-6 fa fa-users ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-6 ng-star-inserted">Группы</span><!----><!----><!----></a><!---->
+                                </div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-6 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-6 ng-star-inserted"
+                                id="pn_id_3_6_4" aria-label="Учебные команды" aria-level="1" aria-setsize="9"
+                                aria-posinset="5">
+                                <div class="p-menuitem-content ng-tns-c3117304647-6"><!----><a
+                                    class="p-menuitem-link ng-tns-c3117304647-6 ng-star-inserted"
+                                    title="Учебные команды" data-pc-section="action" tabindex="0"
+                                    href="https://utmn-test.modeus.org/period-planning/training-teams"
+                                    target="_self"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-6 fa fa-users ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-6 ng-star-inserted">Учебные
+                                      команды</span><!----><!----><!----></a><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-6 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-6 ng-star-inserted"
+                                id="pn_id_3_6_5" aria-label="Учебные периоды" aria-level="1" aria-setsize="9"
+                                aria-posinset="6">
+                                <div class="p-menuitem-content ng-tns-c3117304647-6"><!----><a
+                                    class="p-menuitem-link ng-tns-c3117304647-6 ng-star-inserted"
+                                    title="Учебные периоды" data-pc-section="action" tabindex="0"
+                                    href="https://utmn-test.modeus.org/period-planning/academic-period-realizations"
+                                    target="_self"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-6 fa fa-calendar-o ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-6 ng-star-inserted">Учебные
+                                      периоды</span><!----><!----><!----></a><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-6 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-6 ng-star-inserted"
+                                id="pn_id_3_6_6" aria-label="Повторные аттестации" aria-level="1" aria-setsize="9"
+                                aria-posinset="7">
+                                <div class="p-menuitem-content ng-tns-c3117304647-6"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-6 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/lesson-repeat-planning-app"
+                                    data-pc-section="action" tabindex="0"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-6 fa fa-graduation-cap ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-6 ng-star-inserted">Повторные
+                                      аттестации</span><!----><!----><!----></a><!----><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-6 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-6 ng-star-inserted"
+                                id="pn_id_3_6_7" aria-label="Планирование контингента" aria-level="1" aria-setsize="9"
+                                aria-posinset="8">
+                                <div class="p-menuitem-content ng-tns-c3117304647-6"><!----><a
+                                    class="p-menuitem-link ng-tns-c3117304647-6 ng-star-inserted"
+                                    title="Планирование контингента" data-pc-section="action" tabindex="0"
+                                    href="https://utmn-test.modeus.org/period-planning/contingent-plan"
+                                    target="_self"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-6 fa fa-circle ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-6 ng-star-inserted">Планирование
+                                      контингента</span><!----><!----><!----></a><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-6 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-6 ng-star-inserted"
+                                id="pn_id_3_6_8" aria-label="Настройки" aria-level="1" aria-setsize="9"
+                                aria-posinset="9">
+                                <div class="p-menuitem-content ng-tns-c3117304647-6"><!----><a
+                                    class="p-menuitem-link ng-tns-c3117304647-6 ng-star-inserted" title="Настройки"
+                                    data-pc-section="action" tabindex="0"
+                                    href="https://utmn-test.modeus.org/period-planning/settings"
+                                    target="_self"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-6 fa fa-cog ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-6 ng-star-inserted">Настройки</span><!----><!----><!----></a><!---->
+                                </div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-6 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                            </ul>
+                          </p-panelmenusub></p-panelmenulist>
+                      </div>
+                    </div><!---->
+                  </div><!----><!---->
+                  <div class="p-panelmenu-panel ng-tns-c2430882948-3 ng-star-inserted" data-pc-section="panel">
+                    <div role="button" class="p-element ng-tns-c2430882948-3 p-component p-panelmenu-header"
+                      id="pn_id_3_7_header" tabindex="0" aria-expanded="false" aria-label="Сотрудники"
+                      aria-controls="pn_id_3_7_content" data-p-highlight="false" data-pc-section="header">
+                      <div class="p-panelmenu-header-content ng-tns-c2430882948-3"><a
+                          class="p-panelmenu-header-action ng-tns-c2430882948-3 ng-star-inserted" target="_self"
+                          tabindex="-1" title="Сотрудники" data-pc-section="headeraction"><!---->
+                          <chevronrighticon class="p-element p-icon-wrapper ng-tns-c2430882948-3 ng-star-inserted"><svg
+                              width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"
+                              class="p-icon p-submenu-icon" aria-hidden="true">
+                              <path
+                                d="M4.38708 13C4.28408 13.0005 4.18203 12.9804 4.08691 12.9409C3.99178 12.9014 3.9055 12.8433 3.83313 12.7701C3.68634 12.6231 3.60388 12.4238 3.60388 12.2161C3.60388 12.0084 3.68634 11.8091 3.83313 11.6622L8.50507 6.99022L3.83313 2.31827C3.69467 2.16968 3.61928 1.97313 3.62287 1.77005C3.62645 1.56698 3.70872 1.37322 3.85234 1.22959C3.99596 1.08597 4.18972 1.00371 4.3928 1.00012C4.59588 0.996539 4.79242 1.07192 4.94102 1.21039L10.1669 6.43628C10.3137 6.58325 10.3962 6.78249 10.3962 6.99022C10.3962 7.19795 10.3137 7.39718 10.1669 7.54416L4.94102 12.7701C4.86865 12.8433 4.78237 12.9014 4.68724 12.9409C4.59212 12.9804 4.49007 13.0005 4.38708 13Z"
+                                fill="currentColor"></path>
+                            </svg></chevronrighticon><!----><!----><!----><!----><!----><!----><span
+                            class="p-menuitem-icon ng-tns-c2430882948-3 fa fa-op ng-star-inserted"></span><!----><span
+                            class="p-menuitem-text ng-tns-c2430882948-3 ng-star-inserted">Сотрудники</span><!----><!----><!---->
+                        </a><!----><!----></div>
+                    </div><!---->
+                    <div role="region"
+                      class="p-toggleable-content ng-trigger ng-trigger-rootItem ng-tns-c2430882948-3 ng-star-inserted"
+                      id="pn_id_3_7_content" aria-labelledby="pn_id_3_7_header" data-pc-section="toggleablecontent"
+                      style="height: 0px;">
+                      <div class="p-panelmenu-content ng-tns-c2430882948-3" data-pc-section="menucontent">
+                        <p-panelmenulist class="p-element ng-tns-c2430882948-3"><p-panelmenusub
+                            class="p-element ng-tns-c3117304647-7 ng-star-inserted" id="pn_id_3_7_list" style="">
+                            <ul role="tree" class="ng-tns-c3117304647-7 p-submenu-list p-panelmenu-root-list"
+                              tabindex="-1" data-pc-section="menu" aria-hidden="true"><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-7 ng-star-inserted"
+                                id="pn_id_3_7_0" aria-label="Сотрудники" aria-level="1" aria-setsize="3"
+                                aria-posinset="1">
+                                <div class="p-menuitem-content ng-tns-c3117304647-7"><!----><a
+                                    class="p-menuitem-link ng-tns-c3117304647-7 ng-star-inserted" title="Сотрудники"
+                                    data-pc-section="action" tabindex="-1"
+                                    href="https://utmn-test.modeus.org/period-planning/employees"
+                                    target="_self"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-7 fa fa-users ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-7 ng-star-inserted">Сотрудники</span><!----><!----><!----></a><!---->
+                                </div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-7 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-7 ng-star-inserted"
+                                id="pn_id_3_7_1" aria-label="Замена сотрудников" aria-level="1" aria-setsize="3"
+                                aria-posinset="2">
+                                <div class="p-menuitem-content ng-tns-c3117304647-7"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-7 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/employee-replacement" data-pc-section="action"
+                                    tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-7 fa fa-cog ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-7 ng-star-inserted">Замена
+                                      сотрудников</span><!----><!----><!----></a><!----><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-7 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-7 ng-star-inserted"
+                                id="pn_id_3_7_2" aria-label="Вакансии" aria-level="1" aria-setsize="3"
+                                aria-posinset="3">
+                                <div class="p-menuitem-content ng-tns-c3117304647-7"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-7 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/employee-management" data-pc-section="action"
+                                    tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-7 fa fa-op ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-7 ng-star-inserted">Вакансии</span><!----><!----><!----></a><!----><!---->
+                                </div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-7 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                            </ul>
+                          </p-panelmenusub></p-panelmenulist>
+                      </div>
+                    </div><!---->
+                  </div><!----><!---->
+                  <div class="p-panelmenu-panel ng-tns-c2430882948-3 ng-star-inserted" data-pc-section="panel">
+                    <div role="button" class="p-element ng-tns-c2430882948-3 p-component p-panelmenu-header"
+                      id="pn_id_3_8_header" tabindex="0" aria-expanded="false" aria-label="Студенты"
+                      aria-controls="pn_id_3_8_content" data-p-highlight="false" data-pc-section="header">
+                      <div class="p-panelmenu-header-content ng-tns-c2430882948-3"><a
+                          class="p-panelmenu-header-action ng-tns-c2430882948-3 ng-star-inserted" target="_self"
+                          tabindex="-1" title="Студенты" data-pc-section="headeraction"><!---->
+                          <chevronrighticon class="p-element p-icon-wrapper ng-tns-c2430882948-3 ng-star-inserted"><svg
+                              width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"
+                              class="p-icon p-submenu-icon" aria-hidden="true">
+                              <path
+                                d="M4.38708 13C4.28408 13.0005 4.18203 12.9804 4.08691 12.9409C3.99178 12.9014 3.9055 12.8433 3.83313 12.7701C3.68634 12.6231 3.60388 12.4238 3.60388 12.2161C3.60388 12.0084 3.68634 11.8091 3.83313 11.6622L8.50507 6.99022L3.83313 2.31827C3.69467 2.16968 3.61928 1.97313 3.62287 1.77005C3.62645 1.56698 3.70872 1.37322 3.85234 1.22959C3.99596 1.08597 4.18972 1.00371 4.3928 1.00012C4.59588 0.996539 4.79242 1.07192 4.94102 1.21039L10.1669 6.43628C10.3137 6.58325 10.3962 6.78249 10.3962 6.99022C10.3962 7.19795 10.3137 7.39718 10.1669 7.54416L4.94102 12.7701C4.86865 12.8433 4.78237 12.9014 4.68724 12.9409C4.59212 12.9804 4.49007 13.0005 4.38708 13Z"
+                                fill="currentColor"></path>
+                            </svg></chevronrighticon><!----><!----><!----><!----><!----><!----><span
+                            class="p-menuitem-icon ng-tns-c2430882948-3 fa fa-op ng-star-inserted"></span><!----><span
+                            class="p-menuitem-text ng-tns-c2430882948-3 ng-star-inserted">Студенты</span><!----><!----><!---->
+                        </a><!----><!----></div>
+                    </div><!---->
+                    <div role="region"
+                      class="p-toggleable-content ng-trigger ng-trigger-rootItem ng-tns-c2430882948-3 ng-star-inserted"
+                      id="pn_id_3_8_content" aria-labelledby="pn_id_3_8_header" data-pc-section="toggleablecontent"
+                      style="height: 0px;">
+                      <div class="p-panelmenu-content ng-tns-c2430882948-3" data-pc-section="menucontent">
+                        <p-panelmenulist class="p-element ng-tns-c2430882948-3"><p-panelmenusub
+                            class="p-element ng-tns-c3117304647-8 ng-star-inserted" id="pn_id_3_8_list" style="">
+                            <ul role="tree" class="ng-tns-c3117304647-8 p-submenu-list p-panelmenu-root-list"
+                              tabindex="-1" data-pc-section="menu" aria-hidden="true"><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-8 ng-star-inserted"
+                                id="pn_id_3_8_0" aria-label="Все студенты" aria-level="1" aria-setsize="2"
+                                aria-posinset="1">
+                                <div class="p-menuitem-content ng-tns-c3117304647-8"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-8 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/students-management/students"
+                                    data-pc-section="action" tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-8 fa fa-users ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-8 ng-star-inserted">Все
+                                      студенты</span><!----><!----><!----></a><!----><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-8 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-8 ng-star-inserted"
+                                id="pn_id_3_8_1" aria-label="Последние операции со студентами" aria-level="1"
+                                aria-setsize="2" aria-posinset="2">
+                                <div class="p-menuitem-content ng-tns-c3117304647-8"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-8 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/students-management/operations/operations-management"
+                                    data-pc-section="action" tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-8 fa fa-cog ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-8 ng-star-inserted">Последние операции
+                                      со студентами</span><!----><!----><!----></a><!----><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-8 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                            </ul>
+                          </p-panelmenusub></p-panelmenulist>
+                      </div>
+                    </div><!---->
+                  </div><!----><!---->
+                  <div class="p-panelmenu-panel ng-tns-c2430882948-3 ng-star-inserted" data-pc-section="panel">
+                    <div role="button" class="p-element ng-tns-c2430882948-3 p-component p-panelmenu-header"
+                      id="pn_id_3_9_header" tabindex="0" aria-expanded="false" aria-label="Отчеты"
+                      aria-controls="pn_id_3_9_content" data-p-highlight="false" data-pc-section="header">
+                      <div class="p-panelmenu-header-content ng-tns-c2430882948-3"><a
+                          class="p-panelmenu-header-action ng-tns-c2430882948-3 ng-star-inserted" target="_self"
+                          tabindex="-1" title="Отчеты" data-pc-section="headeraction"><!---->
+                          <chevronrighticon class="p-element p-icon-wrapper ng-tns-c2430882948-3 ng-star-inserted"><svg
+                              width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"
+                              class="p-icon p-submenu-icon" aria-hidden="true">
+                              <path
+                                d="M4.38708 13C4.28408 13.0005 4.18203 12.9804 4.08691 12.9409C3.99178 12.9014 3.9055 12.8433 3.83313 12.7701C3.68634 12.6231 3.60388 12.4238 3.60388 12.2161C3.60388 12.0084 3.68634 11.8091 3.83313 11.6622L8.50507 6.99022L3.83313 2.31827C3.69467 2.16968 3.61928 1.97313 3.62287 1.77005C3.62645 1.56698 3.70872 1.37322 3.85234 1.22959C3.99596 1.08597 4.18972 1.00371 4.3928 1.00012C4.59588 0.996539 4.79242 1.07192 4.94102 1.21039L10.1669 6.43628C10.3137 6.58325 10.3962 6.78249 10.3962 6.99022C10.3962 7.19795 10.3137 7.39718 10.1669 7.54416L4.94102 12.7701C4.86865 12.8433 4.78237 12.9014 4.68724 12.9409C4.59212 12.9804 4.49007 13.0005 4.38708 13Z"
+                                fill="currentColor"></path>
+                            </svg></chevronrighticon><!----><!----><!----><!----><!----><!----><span
+                            class="p-menuitem-icon ng-tns-c2430882948-3 fa fa-list-alt ng-star-inserted"></span><!----><span
+                            class="p-menuitem-text ng-tns-c2430882948-3 ng-star-inserted">Отчеты</span><!----><!----><!---->
+                        </a><!----><!----></div>
+                    </div><!---->
+                    <div role="region"
+                      class="p-toggleable-content ng-trigger ng-trigger-rootItem ng-tns-c2430882948-3 ng-star-inserted"
+                      id="pn_id_3_9_content" aria-labelledby="pn_id_3_9_header" data-pc-section="toggleablecontent"
+                      style="height: 0px;">
+                      <div class="p-panelmenu-content ng-tns-c2430882948-3" data-pc-section="menucontent">
+                        <p-panelmenulist class="p-element ng-tns-c2430882948-3"><p-panelmenusub
+                            class="p-element ng-tns-c3117304647-9 ng-star-inserted" id="pn_id_3_9_list" style="">
+                            <ul role="tree" class="ng-tns-c3117304647-9 p-submenu-list p-panelmenu-root-list"
+                              tabindex="-1" data-pc-section="menu" aria-hidden="true"><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-9 ng-star-inserted"
+                                id="pn_id_3_9_0" aria-label="Список отчетов" aria-level="1" aria-setsize="1"
+                                aria-posinset="1">
+                                <div class="p-menuitem-content ng-tns-c3117304647-9"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-9 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/reporting/index" data-pc-section="action"
+                                    tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-9 fa fa-file-text ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-9 ng-star-inserted">Список
+                                      отчетов</span><!----><!----><!----></a><!----><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-9 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                            </ul>
+                          </p-panelmenusub></p-panelmenulist>
+                      </div>
+                    </div><!---->
+                  </div><!----><!---->
+                  <div class="p-panelmenu-panel ng-tns-c2430882948-3 ng-star-inserted" data-pc-section="panel">
+                    <div role="button" class="p-element ng-tns-c2430882948-3 p-component p-panelmenu-header"
+                      id="pn_id_3_10_header" tabindex="0" aria-expanded="false" aria-label="Успеваемость"
+                      aria-controls="pn_id_3_10_content" data-p-highlight="false" data-pc-section="header">
+                      <div class="p-panelmenu-header-content ng-tns-c2430882948-3"><a
+                          class="p-panelmenu-header-action ng-tns-c2430882948-3 ng-star-inserted" target="_self"
+                          href="https://utmn-test.modeus.org/results-control/teacher-plan" tabindex="-1"
+                          title="Успеваемость" data-pc-section="headeraction"><!----><span
+                            class="p-menuitem-icon ng-tns-c2430882948-3 fa fa-check-square-o ng-star-inserted"></span><!----><span
+                            class="p-menuitem-text ng-tns-c2430882948-3 ng-star-inserted">Успеваемость</span><!----><!----><!----></a><!----><!---->
+                      </div>
+                    </div><!----><!---->
+                  </div><!----><!---->
+                  <div class="p-panelmenu-panel ng-tns-c2430882948-3 ng-star-inserted" data-pc-section="panel">
+                    <div role="button" class="p-element ng-tns-c2430882948-3 p-component p-panelmenu-header"
+                      id="pn_id_3_11_header" tabindex="0" aria-expanded="false" aria-label="Мониторинг успеваемости"
+                      aria-controls="pn_id_3_11_content" data-p-highlight="false" data-pc-section="header">
+                      <div class="p-panelmenu-header-content ng-tns-c2430882948-3"><a
+                          class="p-panelmenu-header-action ng-tns-c2430882948-3 ng-star-inserted" target="_self"
+                          tabindex="-1" title="Мониторинг успеваемости" data-pc-section="headeraction"><!---->
+                          <chevronrighticon class="p-element p-icon-wrapper ng-tns-c2430882948-3 ng-star-inserted"><svg
+                              width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"
+                              class="p-icon p-submenu-icon" aria-hidden="true">
+                              <path
+                                d="M4.38708 13C4.28408 13.0005 4.18203 12.9804 4.08691 12.9409C3.99178 12.9014 3.9055 12.8433 3.83313 12.7701C3.68634 12.6231 3.60388 12.4238 3.60388 12.2161C3.60388 12.0084 3.68634 11.8091 3.83313 11.6622L8.50507 6.99022L3.83313 2.31827C3.69467 2.16968 3.61928 1.97313 3.62287 1.77005C3.62645 1.56698 3.70872 1.37322 3.85234 1.22959C3.99596 1.08597 4.18972 1.00371 4.3928 1.00012C4.59588 0.996539 4.79242 1.07192 4.94102 1.21039L10.1669 6.43628C10.3137 6.58325 10.3962 6.78249 10.3962 6.99022C10.3962 7.19795 10.3137 7.39718 10.1669 7.54416L4.94102 12.7701C4.86865 12.8433 4.78237 12.9014 4.68724 12.9409C4.59212 12.9804 4.49007 13.0005 4.38708 13Z"
+                                fill="currentColor"></path>
+                            </svg></chevronrighticon><!----><!----><!----><!----><!----><!----><span
+                            class="p-menuitem-icon ng-tns-c2430882948-3 fa fa-bar-chart-o ng-star-inserted"></span><!----><span
+                            class="p-menuitem-text ng-tns-c2430882948-3 ng-star-inserted">Мониторинг
+                            успеваемости</span><!----><!----><!---->
+                        </a><!----><!----></div>
+                    </div><!---->
+                    <div role="region"
+                      class="p-toggleable-content ng-trigger ng-trigger-rootItem ng-tns-c2430882948-3 ng-star-inserted"
+                      id="pn_id_3_11_content" aria-labelledby="pn_id_3_11_header" data-pc-section="toggleablecontent"
+                      style="height: 0px;">
+                      <div class="p-panelmenu-content ng-tns-c2430882948-3" data-pc-section="menucontent">
+                        <p-panelmenulist class="p-element ng-tns-c2430882948-3"><p-panelmenusub
+                            class="p-element ng-tns-c3117304647-10 ng-star-inserted" id="pn_id_3_11_list" style="">
+                            <ul role="tree" class="ng-tns-c3117304647-10 p-submenu-list p-panelmenu-root-list"
+                              tabindex="-1" data-pc-section="menu" aria-hidden="true"><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-10 ng-star-inserted"
+                                id="pn_id_3_11_0" aria-label="Посещаемость и рейтинг" aria-level="1" aria-setsize="2"
+                                aria-posinset="1">
+                                <div class="p-menuitem-content ng-tns-c3117304647-10"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-10 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/students-app/students-list"
+                                    data-pc-section="action" tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-10 fa fa-star ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-10 ng-star-inserted">Посещаемость и
+                                      рейтинг</span><!----><!----><!----></a><!----><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-10 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-10 ng-star-inserted"
+                                id="pn_id_3_11_1" aria-label="Успеваемость студентов" aria-level="1" aria-setsize="2"
+                                aria-posinset="2">
+                                <div class="p-menuitem-content ng-tns-c3117304647-10"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-10 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/course-unit-results-app/course-unit-results"
+                                    data-pc-section="action" tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-10 fa fa-trophy ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-10 ng-star-inserted">Успеваемость
+                                      студентов</span><!----><!----><!----></a><!----><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-10 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                            </ul>
+                          </p-panelmenusub></p-panelmenulist>
+                      </div>
+                    </div><!---->
+                  </div><!----><!---->
+                  <div class="p-panelmenu-panel ng-tns-c2430882948-3 ng-star-inserted" data-pc-section="panel">
+                    <div role="button" class="p-element ng-tns-c2430882948-3 p-component p-panelmenu-header"
+                      id="pn_id_3_12_header" tabindex="0" aria-expanded="false" aria-label="Расписание"
+                      aria-controls="pn_id_3_12_content" data-p-highlight="false" data-pc-section="header">
+                      <div class="p-panelmenu-header-content ng-tns-c2430882948-3"><a
+                          class="p-panelmenu-header-action ng-tns-c2430882948-3 ng-star-inserted" target="_self"
+                          tabindex="-1" title="Расписание" data-pc-section="headeraction"><!---->
+                          <chevronrighticon class="p-element p-icon-wrapper ng-tns-c2430882948-3 ng-star-inserted"><svg
+                              width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"
+                              class="p-icon p-submenu-icon" aria-hidden="true">
+                              <path
+                                d="M4.38708 13C4.28408 13.0005 4.18203 12.9804 4.08691 12.9409C3.99178 12.9014 3.9055 12.8433 3.83313 12.7701C3.68634 12.6231 3.60388 12.4238 3.60388 12.2161C3.60388 12.0084 3.68634 11.8091 3.83313 11.6622L8.50507 6.99022L3.83313 2.31827C3.69467 2.16968 3.61928 1.97313 3.62287 1.77005C3.62645 1.56698 3.70872 1.37322 3.85234 1.22959C3.99596 1.08597 4.18972 1.00371 4.3928 1.00012C4.59588 0.996539 4.79242 1.07192 4.94102 1.21039L10.1669 6.43628C10.3137 6.58325 10.3962 6.78249 10.3962 6.99022C10.3962 7.19795 10.3137 7.39718 10.1669 7.54416L4.94102 12.7701C4.86865 12.8433 4.78237 12.9014 4.68724 12.9409C4.59212 12.9804 4.49007 13.0005 4.38708 13Z"
+                                fill="currentColor"></path>
+                            </svg></chevronrighticon><!----><!----><!----><!----><!----><!----><span
+                            class="p-menuitem-icon ng-tns-c2430882948-3 fa fa-stud ng-star-inserted"></span><!----><span
+                            class="p-menuitem-text ng-tns-c2430882948-3 ng-star-inserted">Расписание</span><!----><!----><!---->
+                        </a><!----><!----></div>
+                    </div><!---->
+                    <div role="region"
+                      class="p-toggleable-content ng-trigger ng-trigger-rootItem ng-tns-c2430882948-3 ng-star-inserted"
+                      id="pn_id_3_12_content" aria-labelledby="pn_id_3_12_header" data-pc-section="toggleablecontent"
+                      style="height: 0px;">
+                      <div class="p-panelmenu-content ng-tns-c2430882948-3" data-pc-section="menucontent">
+                        <p-panelmenulist class="p-element ng-tns-c2430882948-3"><p-panelmenusub
+                            class="p-element ng-tns-c3117304647-11 ng-star-inserted" id="pn_id_3_12_list" style="">
+                            <ul role="tree" class="ng-tns-c3117304647-11 p-submenu-list p-panelmenu-root-list"
+                              tabindex="-1" data-pc-section="menu" aria-hidden="true"><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-11 ng-star-inserted"
+                                id="pn_id_3_12_0" aria-label="Список расписаний" aria-level="1" aria-setsize="6"
+                                aria-posinset="1">
+                                <div class="p-menuitem-content ng-tns-c3117304647-11"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-11 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/schedule-planning/schedules"
+                                    data-pc-section="action" tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-11 fa fa-list ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-11 ng-star-inserted">Список
+                                      расписаний</span><!----><!----><!----></a><!----><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-11 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-11 ng-star-inserted"
+                                id="pn_id_3_12_1" aria-label="Учебный календарь" aria-level="1" aria-setsize="6"
+                                aria-posinset="2">
+                                <div class="p-menuitem-content ng-tns-c3117304647-11"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-11 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/schedule-planning/academic-calendar"
+                                    data-pc-section="action" tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-11 fa fa-calendar-o ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-11 ng-star-inserted">Учебный
+                                      календарь</span><!----><!----><!----></a><!----><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-11 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-11 ng-star-inserted"
+                                id="pn_id_3_12_2" aria-label="Календарь" aria-level="1" aria-setsize="6"
+                                aria-posinset="3">
+                                <div class="p-menuitem-content ng-tns-c3117304647-11"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-11 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/schedule-planning/calendar"
+                                    data-pc-section="action" tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-11 fa fa-calendar-plus-o ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-11 ng-star-inserted">Календарь</span><!----><!----><!----></a><!----><!---->
+                                </div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-11 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-11 ng-star-inserted"
+                                id="pn_id_3_12_3" aria-label="Список конфликтов" aria-level="1" aria-setsize="6"
+                                aria-posinset="4">
+                                <div class="p-menuitem-content ng-tns-c3117304647-11"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-11 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/schedule-planning/conflicts"
+                                    data-pc-section="action" tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-11 fa fa-exclamation-triangle ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-11 ng-star-inserted">Список
+                                      конфликтов</span><!----><!----><!----></a><!----><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-11 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-11 ng-star-inserted"
+                                id="pn_id_3_12_4" aria-label="Качество расписания" aria-level="1" aria-setsize="6"
+                                aria-posinset="5">
+                                <div class="p-menuitem-content ng-tns-c3117304647-11"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-11 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/schedule-planning/reports"
+                                    data-pc-section="action" tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-11 fa fa-bullseye ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-11 ng-star-inserted">Качество
+                                      расписания</span><!----><!----><!----></a><!----><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-11 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-11 ng-star-inserted"
+                                id="pn_id_3_12_5" aria-label="Публикация" aria-level="1" aria-setsize="6"
+                                aria-posinset="6">
+                                <div class="p-menuitem-content ng-tns-c3117304647-11"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-11 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/schedule-planning/batches"
+                                    data-pc-section="action" tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-11 fa fa-share-square-o ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-11 ng-star-inserted">Публикация</span><!----><!----><!----></a><!----><!---->
+                                </div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-11 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                            </ul>
+                          </p-panelmenusub></p-panelmenulist>
+                      </div>
+                    </div><!---->
+                  </div><!----><!---->
+                  <div class="p-panelmenu-panel ng-tns-c2430882948-3 ng-star-inserted" data-pc-section="panel">
+                    <div role="button" class="p-element ng-tns-c2430882948-3 p-component p-panelmenu-header"
+                      id="pn_id_3_13_header" tabindex="0" aria-expanded="false" aria-label="Рейтинги обучающихся"
+                      aria-controls="pn_id_3_13_content" data-p-highlight="false" data-pc-section="header">
+                      <div class="p-panelmenu-header-content ng-tns-c2430882948-3"><a
+                          class="p-panelmenu-header-action ng-tns-c2430882948-3 ng-star-inserted" target="_self"
+                          tabindex="-1" title="Рейтинги обучающихся" data-pc-section="headeraction"><!---->
+                          <chevronrighticon class="p-element p-icon-wrapper ng-tns-c2430882948-3 ng-star-inserted"><svg
+                              width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"
+                              class="p-icon p-submenu-icon" aria-hidden="true">
+                              <path
+                                d="M4.38708 13C4.28408 13.0005 4.18203 12.9804 4.08691 12.9409C3.99178 12.9014 3.9055 12.8433 3.83313 12.7701C3.68634 12.6231 3.60388 12.4238 3.60388 12.2161C3.60388 12.0084 3.68634 11.8091 3.83313 11.6622L8.50507 6.99022L3.83313 2.31827C3.69467 2.16968 3.61928 1.97313 3.62287 1.77005C3.62645 1.56698 3.70872 1.37322 3.85234 1.22959C3.99596 1.08597 4.18972 1.00371 4.3928 1.00012C4.59588 0.996539 4.79242 1.07192 4.94102 1.21039L10.1669 6.43628C10.3137 6.58325 10.3962 6.78249 10.3962 6.99022C10.3962 7.19795 10.3137 7.39718 10.1669 7.54416L4.94102 12.7701C4.86865 12.8433 4.78237 12.9014 4.68724 12.9409C4.59212 12.9804 4.49007 13.0005 4.38708 13Z"
+                                fill="currentColor"></path>
+                            </svg></chevronrighticon><!----><!----><!----><!----><!----><!----><span
+                            class="p-menuitem-icon ng-tns-c2430882948-3 fa fa-signal ng-star-inserted"></span><!----><span
+                            class="p-menuitem-text ng-tns-c2430882948-3 ng-star-inserted">Рейтинги
+                            обучающихся</span><!----><!----><!---->
+                        </a><!----><!----></div>
+                    </div><!---->
+                    <div role="region"
+                      class="p-toggleable-content ng-trigger ng-trigger-rootItem ng-tns-c2430882948-3 ng-star-inserted"
+                      id="pn_id_3_13_content" aria-labelledby="pn_id_3_13_header" data-pc-section="toggleablecontent"
+                      style="height: 0px;">
+                      <div class="p-panelmenu-content ng-tns-c2430882948-3" data-pc-section="menucontent">
+                        <p-panelmenulist class="p-element ng-tns-c2430882948-3"><p-panelmenusub
+                            class="p-element ng-tns-c3117304647-12 ng-star-inserted" id="pn_id_3_13_list" style="">
+                            <ul role="tree" class="ng-tns-c3117304647-12 p-submenu-list p-panelmenu-root-list"
+                              tabindex="-1" data-pc-section="menu" aria-hidden="true"><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-12 ng-star-inserted"
+                                id="pn_id_3_13_0" aria-label="Рейтинг по GPA" aria-level="1" aria-setsize="2"
+                                aria-posinset="1">
+                                <div class="p-menuitem-content ng-tns-c3117304647-12"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-12 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/rating/academical-by-period"
+                                    data-pc-section="action" tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-12 fa fa-null ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-12 ng-star-inserted">Рейтинг по
+                                      GPA</span><!----><!----><!----></a><!----><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-12 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-12 ng-star-inserted"
+                                id="pn_id_3_13_1" aria-label="Рейтинг по CGPA" aria-level="1" aria-setsize="2"
+                                aria-posinset="2">
+                                <div class="p-menuitem-content ng-tns-c3117304647-12"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-12 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/rating/academical-full" data-pc-section="action"
+                                    tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-12 fa fa-null ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-12 ng-star-inserted">Рейтинг по
+                                      CGPA</span><!----><!----><!----></a><!----><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-12 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                            </ul>
+                          </p-panelmenusub></p-panelmenulist>
+                      </div>
+                    </div><!---->
+                  </div><!----><!---->
+                  <div class="p-panelmenu-panel ng-tns-c2430882948-3 ng-star-inserted" data-pc-section="panel">
+                    <div role="button" class="p-element ng-tns-c2430882948-3 p-component p-panelmenu-header"
+                      id="pn_id_3_14_header" tabindex="0" aria-expanded="false" aria-label="Причины отсутствия"
+                      aria-controls="pn_id_3_14_content" data-p-highlight="false" data-pc-section="header">
+                      <div class="p-panelmenu-header-content ng-tns-c2430882948-3"><a
+                          class="p-panelmenu-header-action ng-tns-c2430882948-3 ng-star-inserted" target="_self"
+                          href="https://utmn-test.modeus.org/absence-reasons-management" tabindex="-1"
+                          title="Причины отсутствия" data-pc-section="headeraction"><!----><span
+                            class="p-menuitem-icon ng-tns-c2430882948-3 fa fa-file-o ng-star-inserted"></span><!----><span
+                            class="p-menuitem-text ng-tns-c2430882948-3 ng-star-inserted">Причины
+                            отсутствия</span><!----><!----><!----></a><!----><!----></div>
+                    </div><!----><!---->
+                  </div><!----><!---->
+                  <div class="p-panelmenu-panel ng-tns-c2430882948-3 ng-star-inserted" data-pc-section="panel">
+                    <div role="button" class="p-element ng-tns-c2430882948-3 p-component p-panelmenu-header"
+                      id="pn_id_3_15_header" tabindex="0" aria-expanded="false" aria-label="Мое расписание"
+                      aria-controls="pn_id_3_15_content" data-p-highlight="false" data-pc-section="header">
+                      <div class="p-panelmenu-header-content ng-tns-c2430882948-3"><a
+                          class="p-panelmenu-header-action ng-tns-c2430882948-3 ng-star-inserted" target="_self"
+                          href="https://utmn-test.modeus.org/schedule-calendar/my" tabindex="-1" title="Мое расписание"
+                          data-pc-section="headeraction"><!----><span
+                            class="p-menuitem-icon ng-tns-c2430882948-3 fa fa-calendar ng-star-inserted"></span><!----><span
+                            class="p-menuitem-text ng-tns-c2430882948-3 ng-star-inserted">Мое
+                            расписание</span><!----><!----><!----></a><!----><!----></div>
+                    </div><!----><!---->
+                  </div><!----><!---->
+                  <div class="p-panelmenu-panel ng-tns-c2430882948-3 ng-star-inserted" data-pc-section="panel">
+                    <div role="button" class="p-element ng-tns-c2430882948-3 p-component p-panelmenu-header"
+                      id="pn_id_3_16_header" tabindex="0" aria-expanded="false" aria-label="Выбор модулей"
+                      aria-controls="pn_id_3_16_content" data-p-highlight="false" data-pc-section="header">
+                      <div class="p-panelmenu-header-content ng-tns-c2430882948-3"><a
+                          class="p-panelmenu-header-action ng-tns-c2430882948-3 ng-star-inserted" target="_self"
+                          href="https://utmn-test.modeus.org/learning-path-selection" tabindex="-1"
+                          title="Выбор модулей" data-pc-section="headeraction"><!----><span
+                            class="p-menuitem-icon ng-tns-c2430882948-3 fa fa-check-square-o ng-star-inserted"></span><!----><span
+                            class="p-menuitem-text ng-tns-c2430882948-3 ng-star-inserted">Выбор
+                            модулей</span><!----><!----><!----></a><!----><!----></div>
+                    </div><!----><!---->
+                  </div><!----><!---->
+                  <div class="p-panelmenu-panel ng-tns-c2430882948-3 ng-star-inserted" data-pc-section="panel">
+                    <div role="button" class="p-element ng-tns-c2430882948-3 p-component p-panelmenu-header"
+                      id="pn_id_3_17_header" tabindex="0" aria-expanded="false" aria-label="Управление выбором модулей"
+                      aria-controls="pn_id_3_17_content" data-p-highlight="false" data-pc-section="header">
+                      <div class="p-panelmenu-header-content ng-tns-c2430882948-3"><a
+                          class="p-panelmenu-header-action ng-tns-c2430882948-3 ng-star-inserted" target="_self"
+                          tabindex="-1" title="Управление выбором модулей" data-pc-section="headeraction"><!---->
+                          <chevronrighticon class="p-element p-icon-wrapper ng-tns-c2430882948-3 ng-star-inserted"><svg
+                              width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"
+                              class="p-icon p-submenu-icon" aria-hidden="true">
+                              <path
+                                d="M4.38708 13C4.28408 13.0005 4.18203 12.9804 4.08691 12.9409C3.99178 12.9014 3.9055 12.8433 3.83313 12.7701C3.68634 12.6231 3.60388 12.4238 3.60388 12.2161C3.60388 12.0084 3.68634 11.8091 3.83313 11.6622L8.50507 6.99022L3.83313 2.31827C3.69467 2.16968 3.61928 1.97313 3.62287 1.77005C3.62645 1.56698 3.70872 1.37322 3.85234 1.22959C3.99596 1.08597 4.18972 1.00371 4.3928 1.00012C4.59588 0.996539 4.79242 1.07192 4.94102 1.21039L10.1669 6.43628C10.3137 6.58325 10.3962 6.78249 10.3962 6.99022C10.3962 7.19795 10.3137 7.39718 10.1669 7.54416L4.94102 12.7701C4.86865 12.8433 4.78237 12.9014 4.68724 12.9409C4.59212 12.9804 4.49007 13.0005 4.38708 13Z"
+                                fill="currentColor"></path>
+                            </svg></chevronrighticon><!----><!----><!----><!----><!----><!----><span
+                            class="p-menuitem-icon ng-tns-c2430882948-3 fa fa-binoculars ng-star-inserted"></span><!----><span
+                            class="p-menuitem-text ng-tns-c2430882948-3 ng-star-inserted">Управление выбором
+                            модулей</span><!----><!----><!---->
+                        </a><!----><!----></div>
+                    </div><!---->
+                    <div role="region"
+                      class="p-toggleable-content ng-trigger ng-trigger-rootItem ng-tns-c2430882948-3 ng-star-inserted"
+                      id="pn_id_3_17_content" aria-labelledby="pn_id_3_17_header" data-pc-section="toggleablecontent"
+                      style="height: 0px;">
+                      <div class="p-panelmenu-content ng-tns-c2430882948-3" data-pc-section="menucontent">
+                        <p-panelmenulist class="p-element ng-tns-c2430882948-3"><p-panelmenusub
+                            class="p-element ng-tns-c3117304647-13 ng-star-inserted" id="pn_id_3_17_list" style="">
+                            <ul role="tree" class="ng-tns-c3117304647-13 p-submenu-list p-panelmenu-root-list"
+                              tabindex="-1" data-pc-section="menu" aria-hidden="true"><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-13 ng-star-inserted"
+                                id="pn_id_3_17_0" aria-label="Подготовка выбора" aria-level="1" aria-setsize="2"
+                                aria-posinset="1">
+                                <div class="p-menuitem-content ng-tns-c3117304647-13"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-13 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/menu-constructor" data-pc-section="action"
+                                    tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-13 fa fa-cubes ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-13 ng-star-inserted">Подготовка
+                                      выбора</span><!----><!----><!----></a><!----><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-13 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-13 ng-star-inserted"
+                                id="pn_id_3_17_1" aria-label="Мониторинг выбора" aria-level="1" aria-setsize="2"
+                                aria-posinset="2">
+                                <div class="p-menuitem-content ng-tns-c3117304647-13"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-13 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/monitoring/campaigns" data-pc-section="action"
+                                    tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-13 fa fa-th ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-13 ng-star-inserted">Мониторинг
+                                      выбора</span><!----><!----><!----></a><!----><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-13 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                            </ul>
+                          </p-panelmenusub></p-panelmenulist>
+                      </div>
+                    </div><!---->
+                  </div><!----><!---->
+                  <div class="p-panelmenu-panel ng-tns-c2430882948-3 ng-star-inserted" data-pc-section="panel">
+                    <div role="button" class="p-element ng-tns-c2430882948-3 p-component p-panelmenu-header"
+                      id="pn_id_3_18_header" tabindex="0" aria-expanded="false" aria-label="Моя ИОТ"
+                      aria-controls="pn_id_3_18_content" data-p-highlight="false" data-pc-section="header">
+                      <div class="p-panelmenu-header-content ng-tns-c2430882948-3"><a
+                          class="p-panelmenu-header-action ng-tns-c2430882948-3 ng-star-inserted" target="_self"
+                          href="https://utmn-test.modeus.org/learning-path-designer" tabindex="-1" title="Моя ИОТ"
+                          data-pc-section="headeraction"><!----><span
+                            class="p-menuitem-icon ng-tns-c2430882948-3 fa fa-bar-chart-o ng-star-inserted"></span><!----><span
+                            class="p-menuitem-text ng-tns-c2430882948-3 ng-star-inserted">Моя
+                            ИОТ</span><!----><!----><!----></a><!----><!----></div>
+                    </div><!----><!---->
+                  </div><!----><!---->
+                  <div class="p-panelmenu-panel ng-tns-c2430882948-3 ng-star-inserted" data-pc-section="panel">
+                    <div role="button" class="p-element ng-tns-c2430882948-3 p-component p-panelmenu-header"
+                      id="pn_id_3_19_header" tabindex="0" aria-expanded="false" aria-label="Справочная информация"
+                      aria-controls="pn_id_3_19_content" data-p-highlight="false" data-pc-section="header">
+                      <div class="p-panelmenu-header-content ng-tns-c2430882948-3"><a
+                          class="p-panelmenu-header-action ng-tns-c2430882948-3 ng-star-inserted" target="_self"
+                          tabindex="-1" title="Справочная информация" data-pc-section="headeraction"><!---->
+                          <chevronrighticon class="p-element p-icon-wrapper ng-tns-c2430882948-3 ng-star-inserted"><svg
+                              width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"
+                              class="p-icon p-submenu-icon" aria-hidden="true">
+                              <path
+                                d="M4.38708 13C4.28408 13.0005 4.18203 12.9804 4.08691 12.9409C3.99178 12.9014 3.9055 12.8433 3.83313 12.7701C3.68634 12.6231 3.60388 12.4238 3.60388 12.2161C3.60388 12.0084 3.68634 11.8091 3.83313 11.6622L8.50507 6.99022L3.83313 2.31827C3.69467 2.16968 3.61928 1.97313 3.62287 1.77005C3.62645 1.56698 3.70872 1.37322 3.85234 1.22959C3.99596 1.08597 4.18972 1.00371 4.3928 1.00012C4.59588 0.996539 4.79242 1.07192 4.94102 1.21039L10.1669 6.43628C10.3137 6.58325 10.3962 6.78249 10.3962 6.99022C10.3962 7.19795 10.3137 7.39718 10.1669 7.54416L4.94102 12.7701C4.86865 12.8433 4.78237 12.9014 4.68724 12.9409C4.59212 12.9804 4.49007 13.0005 4.38708 13Z"
+                                fill="currentColor"></path>
+                            </svg></chevronrighticon><!----><!----><!----><!----><!----><!----><span
+                            class="p-menuitem-icon ng-tns-c2430882948-3 fa fa-question-circle ng-star-inserted"></span><!----><span
+                            class="p-menuitem-text ng-tns-c2430882948-3 ng-star-inserted">Справочная
+                            информация</span><!----><!----><!---->
+                        </a><!----><!----></div>
+                    </div><!---->
+                    <div role="region"
+                      class="p-toggleable-content ng-trigger ng-trigger-rootItem ng-tns-c2430882948-3 ng-star-inserted"
+                      id="pn_id_3_19_content" aria-labelledby="pn_id_3_19_header" data-pc-section="toggleablecontent"
+                      style="height: 0px;">
+                      <div class="p-panelmenu-content ng-tns-c2430882948-3" data-pc-section="menucontent">
+                        <p-panelmenulist class="p-element ng-tns-c2430882948-3"><p-panelmenusub
+                            class="p-element ng-tns-c3117304647-14 ng-star-inserted" id="pn_id_3_19_list" style="">
+                            <ul role="tree" class="ng-tns-c3117304647-14 p-submenu-list p-panelmenu-root-list"
+                              tabindex="-1" data-pc-section="menu" aria-hidden="true"><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-14 ng-star-inserted"
+                                id="pn_id_3_19_0" aria-label="Для сотрудников" aria-level="1" aria-setsize="2"
+                                aria-posinset="1">
+                                <div class="p-menuitem-content ng-tns-c3117304647-14"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-14 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/help/for-employees" data-pc-section="action"
+                                    tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-14 fa fa-null ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-14 ng-star-inserted">Для
+                                      сотрудников</span><!----><!----><!----></a><!----><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-14 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                              <li role="treeitem" class="p-element p-menuitem ng-tns-c3117304647-14 ng-star-inserted"
+                                id="pn_id_3_19_1" aria-label="Для администратора" aria-level="1" aria-setsize="2"
+                                aria-posinset="2">
+                                <div class="p-menuitem-content ng-tns-c3117304647-14"><a
+                                    class="p-menuitem-link ng-tns-c3117304647-14 ng-star-inserted" target="_self"
+                                    href="https://utmn-test.modeus.org/help/for-admin" data-pc-section="action"
+                                    tabindex="-1"><!----><span
+                                      class="p-menuitem-icon ng-tns-c3117304647-14 fa fa-null ng-star-inserted"></span><!----><span
+                                      class="p-menuitem-text ng-tns-c3117304647-14 ng-star-inserted">Для
+                                      администратора</span><!----><!----><!----></a><!----><!----></div>
+                                <div class="p-toggleable-content ng-tns-c3117304647-14 ng-trigger ng-trigger-submenu"
+                                  style="height: 0px;"><!----></div>
+                              </li><!----><!----><!---->
+                            </ul>
+                          </p-panelmenusub></p-panelmenulist>
+                      </div>
+                    </div><!---->
+                  </div><!----><!----><!---->
+                </div>
+              </p-panelmenu></modeus-main-menu><!---->
+            <div _ngcontent-ng-c4026485831="" class="contacts">
+              <p _ngcontent-ng-c4026485831="" class="contacts-line">Служба поддержки MODEUS</p><!---->
+              <p _ngcontent-ng-c4026485831="" class="contacts-line ng-star-inserted">Эл. почта: <a
+                  _ngcontent-ng-c4026485831="" href="mailto:help@modeus.org">help@modeus.org</a></p><!---->
+              <p _ngcontent-ng-c4026485831="" class="contacts-line copyright"><a _ngcontent-ng-c4026485831=""
+                  href="http://www.custis.ru/">© custis. 2026</a></p>
+            </div><!---->
+          </div>
+          <div _ngcontent-ng-c4026485831="" class="content" style="margin-top: 30px;"></div>
+        </div><!----><!---->
+      </modeus-aside-panel>
+      <div _ngcontent-ng-c3372894491=""><modeus-notifications-outlet _ngcontent-ng-c3372894491=""
+          _nghost-ng-c3626653301=""><p-toast _ngcontent-ng-c3626653301="" key="root-toast"
+            class="p-element ng-tns-c3410864869-1">
+            <div class="ng-tns-c3410864869-1 p-toast p-component p-toast-top-right"><!----></div>
+          </p-toast><p-messages _ngcontent-ng-c3626653301="" key="root-message" class="p-element ng-tns-c2895595169-2">
+            <div role="alert" class="p-messages p-component ng-tns-c2895595169-2" aria-atomic="true"
+              aria-live="assertive" data-pc-name="message"><!----><!----><!----><!----></div>
+          </p-messages></modeus-notifications-outlet>
+        <div _ngcontent-ng-c3372894491="" class="main-content"><router-outlet
+            _ngcontent-ng-c3480586090=""></router-outlet><app-course-unit-realization-card _nghost-ng-c3242891451=""
+            class="ng-star-inserted"><p-breadcrumb _ngcontent-ng-c3242891451="" styleclass="preserve-spaces"
+              class="p-element">
+              <div data-pc-name="breadcrumb" data-pc-section="root" class="preserve-spaces p-breadcrumb p-component">
+                <ul class="p-breadcrumb-list" data-pc-section="menu"><!----><!---->
+                  <li ptooltip="" class="p-element ng-star-inserted" data-pc-section="menuitem"><a
+                      class="p-menuitem-link ng-star-inserted" target="undefined"
+                      href="https://utmn-test.modeus.org/period-planning/partial-plans" tabindex="0"><!----><span
+                        class="p-menuitem-text ng-star-inserted">Каталог частных
+                        планов</span><!----><!----><!----><!----></a><!----><!----></li><!---->
+                  <li class="p-menuitem-separator ng-star-inserted" data-pc-section="separator">
+                    <chevronrighticon class="p-element p-icon-wrapper ng-star-inserted"><svg width="14" height="14"
+                        viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" class="p-icon"
+                        aria-hidden="true">
+                        <path
+                          d="M4.38708 13C4.28408 13.0005 4.18203 12.9804 4.08691 12.9409C3.99178 12.9014 3.9055 12.8433 3.83313 12.7701C3.68634 12.6231 3.60388 12.4238 3.60388 12.2161C3.60388 12.0084 3.68634 11.8091 3.83313 11.6622L8.50507 6.99022L3.83313 2.31827C3.69467 2.16968 3.61928 1.97313 3.62287 1.77005C3.62645 1.56698 3.70872 1.37322 3.85234 1.22959C3.99596 1.08597 4.18972 1.00371 4.3928 1.00012C4.59588 0.996539 4.79242 1.07192 4.94102 1.21039L10.1669 6.43628C10.3137 6.58325 10.3962 6.78249 10.3962 6.99022C10.3962 7.19795 10.3137 7.39718 10.1669 7.54416L4.94102 12.7701C4.86865 12.8433 4.78237 12.9014 4.68724 12.9409C4.59212 12.9804 4.49007 13.0005 4.38708 13Z"
+                          fill="currentColor"></path>
+                      </svg></chevronrighticon><!----><!---->
+                  </li><!---->
+                  <li ptooltip="" class="p-element ng-star-inserted" data-pc-section="menuitem"><a
+                      class="p-menuitem-link ng-star-inserted" target="undefined"
+                      href="https://utmn-test.modeus.org/period-planning/partial-plans/375f5c51-58e2-4c09-b12f-f239d4ef16ec"
+                      tabindex="0"><!----><span class="p-menuitem-text ng-star-inserted">Частный
+                        план</span><!----><!----><!----><!----></a><!----><!----></li><!---->
+                  <li class="p-menuitem-separator ng-star-inserted" data-pc-section="separator">
+                    <chevronrighticon class="p-element p-icon-wrapper ng-star-inserted"><svg width="14" height="14"
+                        viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" class="p-icon"
+                        aria-hidden="true">
+                        <path
+                          d="M4.38708 13C4.28408 13.0005 4.18203 12.9804 4.08691 12.9409C3.99178 12.9014 3.9055 12.8433 3.83313 12.7701C3.68634 12.6231 3.60388 12.4238 3.60388 12.2161C3.60388 12.0084 3.68634 11.8091 3.83313 11.6622L8.50507 6.99022L3.83313 2.31827C3.69467 2.16968 3.61928 1.97313 3.62287 1.77005C3.62645 1.56698 3.70872 1.37322 3.85234 1.22959C3.99596 1.08597 4.18972 1.00371 4.3928 1.00012C4.59588 0.996539 4.79242 1.07192 4.94102 1.21039L10.1669 6.43628C10.3137 6.58325 10.3962 6.78249 10.3962 6.99022C10.3962 7.19795 10.3137 7.39718 10.1669 7.54416L4.94102 12.7701C4.86865 12.8433 4.78237 12.9014 4.68724 12.9409C4.59212 12.9804 4.49007 13.0005 4.38708 13Z"
+                          fill="currentColor"></path>
+                      </svg></chevronrighticon><!----><!---->
+                  </li><!---->
+                  <li ptooltip="" class="p-element p-disabled ng-star-inserted" data-pc-section="menuitem"><a
+                      class="p-menuitem-link ng-star-inserted" target="undefined"><!----><span
+                        class="p-menuitem-text ng-star-inserted">Реализация
+                        модуля</span><!----><!----><!----><!----></a><!----><!----></li><!----><!----><!---->
+                </ul>
+              </div>
+            </p-breadcrumb>
+            <header _ngcontent-ng-c3242891451="">
+              <h2 _ngcontent-ng-c3242891451=""><span _ngcontent-ng-c3242891451="">Реализация модуля: <span
+                    _ngcontent-ng-c3242891451="" class="preserve-spaces">Мастерская "История государственного
+                    управления"</span></span></h2>
+            </header>
+            <div _ngcontent-ng-c3242891451="" class="info-wrapper">
+              <div _ngcontent-ng-c3242891451="" class="left-part"><app-course-unit-realization-info
+                  _ngcontent-ng-c3242891451="" _nghost-ng-c2669280920="">
+                  <div _ngcontent-ng-c2669280920="" class="info">
+                    <div _ngcontent-ng-c2669280920="" class="line"><a _ngcontent-ng-c2669280920=""
+                        href="https://utmn-test.modeus.org/period-planning/partial-plans/375f5c51-58e2-4c09-b12f-f239d4ef16ec">
+                        Частный план СГЧЯ История России 1 триместр 2026-2027 </a><span _ngcontent-ng-c2669280920=""
+                        class="gray"> (01.09.2026 -
+                        13.12.2026) </span></div>
+                    <div _ngcontent-ng-c2669280920=""><span _ngcontent-ng-c2669280920="" class="gray ng-star-inserted">
+                        Дата начала 01.09.2026 | </span><!----><span _ngcontent-ng-c2669280920=""
+                        class="gray ng-star-inserted"> Дата завершения 13.12.2026 | </span><!----><!----><a
+                        _ngcontent-ng-c2669280920="" target="_blank"
+                        href="https://utmn-test.modeus.org/results-control/teacher-plan/results/95beead2-8e9c-479e-a83f-0bc28682b818">
+                        Результаты </a><span _ngcontent-ng-c2669280920="" class="gray"> | </span><a
+                        _ngcontent-ng-c2669280920="" target="_blank"
+                        href="https://utmn-test.modeus.org/courses/catalog/1b2b9d34-fd06-4152-9659-84bbe16c7082"
+                        class="ng-star-inserted"> В каталоге </a><!----><!----></div>
+                  </div>
+                </app-course-unit-realization-info><app-course-unit-realization-table-warnings
+                  _ngcontent-ng-c3242891451="" _nghost-ng-c3938408385=""
+                  class="ng-star-inserted"><!----><!----><!----><button _ngcontent-ng-c3938408385="" pbutton=""
+                    type="button" icon="pi pi-users" tooltipposition="top"
+                    class="p-element p-button-secondary p-button-rounded p-button p-component p-button-icon-only ng-star-inserted"><span
+                      class="p-button-icon pi pi-users" aria-hidden="true"></span></button><!----><!----><button
+                    _ngcontent-ng-c3938408385="" pbutton="" type="button" icon="pi pi-money-bill" tooltipposition="top"
+                    class="p-element p-button-secondary p-button-rounded p-button p-component p-button-icon-only ng-star-inserted"><span
+                      class="p-button-icon pi pi-money-bill"
+                      aria-hidden="true"></span></button><!----><!----><!----><p-sidebar _ngcontent-ng-c3938408385=""
+                    appendto="body" position="right"
+                    class="p-element ng-tns-c3811825900-105 ng-star-inserted"><!----></p-sidebar><!----></app-course-unit-realization-table-warnings><!---->
+              </div>
+              <div _ngcontent-ng-c3242891451="" class="right-part"><app-status-change-button
+                  _ngcontent-ng-c3242891451="" _nghost-ng-c3554786752=""><p-button _ngcontent-ng-c3554786752=""
+                    type="button" icon="pi pi-angle-down" iconpos="right" class="p-element"><button pripple=""
+                      class="p-ripple p-element p-button p-component" type="button" data-pc-name="button"
+                      data-pc-section="root"><!----><!----><span data-pc-section="icon"
+                        class="pi pi-angle-down p-button-icon p-button-icon-right ng-star-inserted"></span><!----><!----><!----><!----><span
+                        class="p-button-label ng-star-inserted" aria-hidden="false"
+                        data-pc-section="label">Опубликован</span><!----><!----></button></p-button><p-menu
+                    _ngcontent-ng-c3554786752="" appendto="body"
+                    class="p-element ng-tns-c215187649-103 ng-star-inserted"><!----></p-menu></app-status-change-button><app-status-change-info
+                  _ngcontent-ng-c3242891451="" _nghost-ng-c626368855="">
+                  <p _ngcontent-ng-c626368855="" class="gray">Был опубликован 26.11.2026 10:19 пользователем Иванов Иван
+                    Иванович</p>
+                </app-status-change-info></div>
+            </div><p-tabmenu _ngcontent-ng-c3242891451="" class="p-element">
+              <div class="p-tabmenu p-component">
+                <div class="p-tabmenu-nav-container"><!---->
+                  <div class="p-tabmenu-nav-content">
+                    <ul role="menubar" class="p-tabmenu-nav p-reset">
+                      <li role="presentation" ptooltip="" class="p-element p-tabmenuitem ng-star-inserted p-highlight"
+                        data-p-highlight="true"><!----><a role="menuitem" pripple=""
+                          class="p-ripple p-element p-menuitem-link ng-star-inserted p-menuitem-link-active"
+                          aria-label="Общая информация" tabindex="0"
+                          href="https://utmn-test.modeus.org/period-planning/course-unit-realizations/95beead2-8e9c-479e-a83f-0bc28682b818/general"><!----><span
+                            class="p-menuitem-text ng-star-inserted">Общая
+                            информация</span><!----><!----><!----><!----><!----><!----></a><!----></li><!---->
+                      <li role="presentation" ptooltip="" class="p-element p-tabmenuitem ng-star-inserted"
+                        data-p-highlight="false"><!----><a role="menuitem" pripple=""
+                          class="p-ripple p-element p-menuitem-link ng-star-inserted" aria-label="Потоки" tabindex="0"
+                          href="https://utmn-test.modeus.org/period-planning/course-unit-realizations/95beead2-8e9c-479e-a83f-0bc28682b818/curriculum-flows"><!----><span
+                            class="p-menuitem-text ng-star-inserted">Потоки</span><!----><!----><!----><!----><!----><!----></a><!---->
+                      </li><!---->
+                      <li role="presentation" ptooltip="" class="p-element p-tabmenuitem ng-star-inserted"
+                        data-p-highlight="false"><!----><a role="menuitem" pripple=""
+                          class="p-ripple p-element p-menuitem-link ng-star-inserted" aria-label="Циклы" tabindex="0"
+                          href="https://utmn-test.modeus.org/period-planning/course-unit-realizations/95beead2-8e9c-479e-a83f-0bc28682b818/cycles"><!----><span
+                            class="p-menuitem-text ng-star-inserted">Циклы</span><!----><!----><!----><!----><!----><!----></a><!---->
+                      </li><!---->
+                      <li role="presentation" ptooltip="" class="p-element p-tabmenuitem ng-star-inserted"
+                        data-p-highlight="false"><!----><a role="menuitem" pripple=""
+                          class="p-ripple p-element p-menuitem-link ng-star-inserted" aria-label="Преподаватели"
+                          tabindex="0"
+                          href="https://utmn-test.modeus.org/period-planning/course-unit-realizations/95beead2-8e9c-479e-a83f-0bc28682b818/employees"><!----><span
+                            class="p-menuitem-text ng-star-inserted">Преподаватели</span><!----><!----><!----><!----><!----><!----></a><!---->
+                      </li><!---->
+                      <li role="presentation" ptooltip="" class="p-element p-tabmenuitem ng-star-inserted"
+                        data-p-highlight="false"><!----><a role="menuitem" pripple=""
+                          class="p-ripple p-element p-menuitem-link ng-star-inserted"
+                          aria-label="Распределение кредитов" tabindex="0"
+                          href="https://utmn-test.modeus.org/period-planning/course-unit-realizations/95beead2-8e9c-479e-a83f-0bc28682b818/credits"><!----><span
+                            class="p-menuitem-text ng-star-inserted">Распределение
+                            кредитов</span><!----><!----><!----><!----><!----><!----></a><!----></li><!---->
+                      <li role="presentation" ptooltip="" class="p-element p-tabmenuitem ng-star-inserted"
+                        data-p-highlight="false"><!----><a role="menuitem" pripple=""
+                          class="p-ripple p-element p-menuitem-link ng-star-inserted" aria-label="Учебные команды"
+                          tabindex="0"
+                          href="https://utmn-test.modeus.org/period-planning/course-unit-realizations/95beead2-8e9c-479e-a83f-0bc28682b818/training-teams"><!----><span
+                            class="p-menuitem-text ng-star-inserted">Учебные
+                            команды</span><!----><!----><!----><!----><!----><!----></a><!----></li><!----><!---->
+                      <li role="none" class="p-tabmenu-ink-bar" style="width: 164px; left: 0px;"></li>
+                    </ul>
+                  </div><!---->
+                </div>
+              </div>
+            </p-tabmenu>
+            <div _ngcontent-ng-c3242891451="" class="router-wrapper"><router-outlet
+                _ngcontent-ng-c3242891451=""></router-outlet><app-course-unit-realization-general
+                _nghost-ng-c532471352="" class="ng-star-inserted">
+                <div _ngcontent-ng-c532471352="" class="wrapper"><app-course-unit-realizations-general-view
+                    _ngcontent-ng-c532471352="" _nghost-ng-c2000870782="" class="ng-star-inserted">
+                    <div _ngcontent-ng-c2000870782="" class="wrapper">
+                      <div _ngcontent-ng-c2000870782="" class="row">
+                        <div _ngcontent-ng-c2000870782="">Дата начала*</div>
+                        <div _ngcontent-ng-c2000870782="" class="value">01.09.2026</div>
+                      </div>
+                      <div _ngcontent-ng-c2000870782="" class="row">
+                        <div _ngcontent-ng-c2000870782="">Дата конца*</div>
+                        <div _ngcontent-ng-c2000870782="" class="value">13.12.2026</div>
+                      </div>
+                      <div _ngcontent-ng-c2000870782="" class="row">
+                        <div _ngcontent-ng-c2000870782="">Название*</div>
+                        <div _ngcontent-ng-c2000870782="" class="value">Мастерская "История государственного управления"
+                        </div>
+                      </div>
+                      <div _ngcontent-ng-c2000870782="" class="row">
+                        <div _ngcontent-ng-c2000870782="">Краткое название*</div>
+                        <div _ngcontent-ng-c2000870782="" class="value">ИР-М-ИГУ-1 2026</div>
+                      </div>
+                      <div _ngcontent-ng-c2000870782="" class="row">
+                        <div _ngcontent-ng-c2000870782="">Код*</div>
+                        <div _ngcontent-ng-c2000870782="" class="value">ИР-М-ИГУ-1 2026</div>
+                      </div>
+                    </div>
+                  </app-course-unit-realizations-general-view><!----><!----><!----></div>
+              </app-course-unit-realization-general><!----></div>
+          </app-course-unit-realization-card><!----><!----></div>
+      </div>
+    </modeus-root></app-root>
+  <script src="./Модеус - Планирование периода_team_files/runtime.eba8a4f1e5311b63.js" type="module"></script>
+  <script src="./Модеус - Планирование периода_team_files/polyfills.ca6cf867a1665b66.js" type="module"></script>
+  <script src="./Модеус - Планирование периода_team_files/main.0a4a533034f5de15.js" type="module"></script>
+
+</body>
+
+</html>

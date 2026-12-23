@@ -1,0 +1,1885 @@
+﻿<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <AllowPNG/>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>12165</WindowHeight>
+  <WindowWidth>28800</WindowWidth>
+  <WindowTopX>32767</WindowTopX>
+  <WindowTopY>32767</WindowTopY>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:CharSet="204" x:Family="Swiss" ss:Size="11"
+    ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s62" ss:Name="excel-thin-border">
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+  </Style>
+  <Style ss:ID="s63" ss:Name="header">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+  </Style>
+  <Style ss:ID="s65" ss:Parent="s63">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Interior/>
+  </Style>
+  <Style ss:ID="s71" ss:Parent="s62">
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Interior/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Лист1">
+  <Table ss:ExpandedColumnCount="8" ss:ExpandedRowCount="178" x:FullColumns="1"
+   x:FullRows="1" ss:DefaultRowHeight="15">
+   <Column ss:Width="117.75"/>
+   <Column ss:Width="249.75" ss:Span="1"/>
+   <Column ss:Index="4" ss:Width="330"/>
+   <Column ss:Width="30.75"/>
+   <Column ss:Width="60.75"/>
+   <Column ss:Width="78"/>
+   <Column ss:Width="98.25"/>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell ss:StyleID="s65"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:MergeAcross="1" ss:StyleID="s65"><Data ss:Type="String">16-1, &quot;Промежуточная аттестация&quot;, Аттестация</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45.75">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Обучающийся</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Электронная почта</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Направление подготовки</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Учебные команды</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Присутствие</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Работа на учебной встрече</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Итог текущ.</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Итоговая оценка</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">10.05.01 Компьютерная безопасность</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">81</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">41.03.05 Международные отношения</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">81</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">70</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">87</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">10.05.01 Компьютерная безопасность</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">84</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">37.05.01 Клиническая психология</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">81</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">09.03.03 Прикладная информатика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">80</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">37.05.01 Клиническая психология</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">89</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">93</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.01 Экономика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">89</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.04 Государственное и муниципальное управление</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">82</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">86</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.05.02 Таможенное дело</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">88</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">43.03.02 Туризм</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">82</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">39.03.01 Социология</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">82</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">93</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">41.03.01 Зарубежное регионоведение</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">95</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">41.03.05 Международные отношения</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">88</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">36.05.01 Ветеринария</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">80</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">91</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">35.03.08 Водные биоресурсы и аквакультура</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">89</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">44.03.01 Педагогическое образование</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">85</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">83</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">90</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">44.03.01 Педагогическое образование</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">81</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.04 Государственное и муниципальное управление</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">88</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">41.03.01 Зарубежное регионоведение</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">98</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">93</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.02 Менеджмент</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">81</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">80</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">36.05.01 Ветеринария</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">93</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.01 Экономика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">87</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">42.03.05 Медиакоммуникации</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">90</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">41.03.05 Международные отношения</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">84</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.01 Экономика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">88</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">80</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">02.03.03 Математическое обеспечение и администрирование информационных систем</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">94</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">80</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">41.03.01 Зарубежное регионоведение</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">79</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">44.03.01 Педагогическое образование</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">80</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">45.03.01 Филология</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">83</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">36.05.01 Ветеринария</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">83</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">44.03.05 Педагогическое образование (с двумя профилями подготовки)</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">56</Data></Cell>
+    <Cell><Data ss:Type="String">незачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.04 Государственное и муниципальное управление</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">88</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.02 Менеджмент</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">68</Data></Cell>
+    <Cell><Data ss:Type="String">незачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">03.03.02 Физика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">60</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.04 Государственное и муниципальное управление</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">72</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">45.03.02 Лингвистика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">91</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.04 Государственное и муниципальное управление</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">96</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.04 Государственное и муниципальное управление</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">51</Data></Cell>
+    <Cell><Data ss:Type="String">незачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">98</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">09.03.02 Информационные системы и технологии</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">82</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">41.03.05 Международные отношения</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">80</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">45.03.01 Филология</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">57</Data></Cell>
+    <Cell><Data ss:Type="String">незачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">09.03.03 Прикладная информатика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">90</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.04 Государственное и муниципальное управление</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">83</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.04 Государственное и муниципальное управление</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">94</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.02 Менеджмент</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">81</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">45.03.04 Интеллектуальные системы в гуманитарной сфере</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">81</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">41.03.05 Международные отношения</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">89</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">82</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">97</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">36.05.01 Ветеринария</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">70</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">09.03.03 Прикладная информатика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">71</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">36.03.02 Зоотехния</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">86</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">88</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">45.03.01 Филология</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">82</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">91</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">92</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">44.03.01 Педагогическое образование</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">87</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">41.03.01 Зарубежное регионоведение</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">90</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">87</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">44.03.01 Педагогическое образование</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">84</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">91</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">45.03.01 Филология</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">43</Data></Cell>
+    <Cell><Data ss:Type="String">незачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">83</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.02 Менеджмент</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">43</Data></Cell>
+    <Cell><Data ss:Type="String">незачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">77</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">83</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">80</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">36.05.01 Ветеринария</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">87</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.04 Государственное и муниципальное управление</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">94</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.04 Государственное и муниципальное управление</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">81</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">09.03.03 Прикладная информатика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">81</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">06.03.01 Биология</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">94</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">16.03.01 Техническая физика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">86</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.01 Экономика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">86</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">44.03.01 Педагогическое образование</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">64</Data></Cell>
+    <Cell><Data ss:Type="String">незачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.01 Экономика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">88</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.04 Государственное и муниципальное управление</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">95</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">91</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">27.03.05 Инноватика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">незачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">04.03.01 Химия</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">70</Data></Cell>
+    <Cell><Data ss:Type="String">незачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">44.03.05 Педагогическое образование (с двумя профилями подготовки)</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">91</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">56</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.04 Государственное и муниципальное управление</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">81</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">39.03.01 Социология</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">85</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">45.03.01 Филология</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">92</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">02.03.03 Математическое обеспечение и администрирование информационных систем</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">87</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">100</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">84</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">01.03.01 Математика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">90</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">10.05.01 Компьютерная безопасность</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">17</Data></Cell>
+    <Cell><Data ss:Type="String">незачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.01 Экономика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">86</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">43.03.02 Туризм</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">87</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">100</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">90</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">97</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.02 Менеджмент</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">90</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">36.05.01 Ветеринария</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">57</Data></Cell>
+    <Cell><Data ss:Type="String">незачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">99</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">96</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">01.03.01 Математика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">86</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">06.03.01 Биология</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">92</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">41.03.01 Зарубежное регионоведение</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">87</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">94</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">45.03.04 Интеллектуальные системы в гуманитарной сфере</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">87</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.01 Экономика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">86</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.01 Экономика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">83</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">05.03.06 Экология и природопользование</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">95</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">06.05.01 Биоинженерия и биоинформатика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">78</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">44.03.01 Педагогическое образование</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">82</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">41.03.05 Международные отношения</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">91</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.04 Государственное и муниципальное управление</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">85</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">90</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.04 Государственное и муниципальное управление</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">61</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">44.03.01 Педагогическое образование</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">93</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">44.03.05 Педагогическое образование (с двумя профилями подготовки)</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">92</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">44.03.05 Педагогическое образование (с двумя профилями подготовки)</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">88</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">37.03.01 Психология</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">89</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">04.03.01 Химия</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">52</Data></Cell>
+    <Cell><Data ss:Type="String">незачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">44.03.05 Педагогическое образование (с двумя профилями подготовки)</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">81</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.01 Экономика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">87</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">44.03.05 Педагогическое образование (с двумя профилями подготовки)</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">92</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">100</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">83</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">90</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">41.03.01 Зарубежное регионоведение</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">89</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">01.03.01 Математика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">76</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">04.03.01 Химия</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">89</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">44.03.01 Педагогическое образование</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">81</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.04 Государственное и муниципальное управление</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">80</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">85</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">44.03.01 Педагогическое образование</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">85</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.01 Экономика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">84</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">16.03.01 Техническая физика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">82</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">16.03.01 Техническая физика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">88</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">31</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">05.03.03 Картография и геоинформатика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">70</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">36.03.02 Зоотехния</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">87</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.01 Экономика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">85</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">44.03.01 Педагогическое образование</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">80</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">85</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">03.03.02 Физика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">80</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.04 Государственное и муниципальное управление</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">89</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">91</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">92</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">83</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">37.05.01 Клиническая психология</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">84</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">45.03.01 Филология</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">94</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">49</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">01.03.01 Математика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="String">незачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">89</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">41.03.01 Зарубежное регионоведение</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">81</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">09.03.02 Информационные системы и технологии</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">92</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">09.03.02 Информационные системы и технологии</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">86</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">92</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">39.03.01 Социология</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">86</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">40.03.01 Юриспруденция</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">81</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">42.03.02 Журналистика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-03, ИР-М-ИГУ-1 2026 К-03, ИР-М-ИГУ-1 2026 П-03</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">90</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.04 Государственное и муниципальное управление</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-06, ИР-М-ИГУ-1 2026 К-06, ИР-М-ИГУ-1 2026 П-06</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">87</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">01.03.01 Математика</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-01, ИР-М-ИГУ-1 2026 К-01, ИР-М-ИГУ-1 2026 П-01</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">91</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.03.02 Менеджмент</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-04, ИР-М-ИГУ-1 2026 К-04, ИР-М-ИГУ-1 2026 П-04</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">81</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">02.03.03 Математическое обеспечение и администрирование информационных систем</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-05, ИР-М-ИГУ-1 2026 К-05, ИР-М-ИГУ-1 2026 П-05</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">83</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Иванов Иван Иванович</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">obfuscate@email.ru</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">38.05.02 Таможенное дело</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ИР-М-ИГУ-1 2026 АТ-02, ИР-М-ИГУ-1 2026 К-02, ИР-М-ИГУ-1 2026 П-02</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="Number">58</Data></Cell>
+    <Cell><Data ss:Type="String">зачет</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <Unsynced/>
+   <Selected/>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>28</ActiveRow>
+     <ActiveCol>3</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+</Workbook>
